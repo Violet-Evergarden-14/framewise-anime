@@ -1,0 +1,511 @@
+{
+  "$defs": {
+    "AdaptationRisk": {
+      "additionalProperties": false,
+      "properties": {
+        "risk": {
+          "title": "Risk",
+          "type": "string"
+        },
+        "severity": {
+          "default": "medium",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "mitigation": {
+          "default": "",
+          "title": "Mitigation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "risk"
+      ],
+      "title": "AdaptationRisk",
+      "type": "object"
+    },
+    "CanonConstraint": {
+      "additionalProperties": false,
+      "properties": {
+        "constraint_id": {
+          "title": "Constraint Id",
+          "type": "string"
+        },
+        "statement": {
+          "title": "Statement",
+          "type": "string"
+        },
+        "severity": {
+          "default": "soft",
+          "enum": [
+            "hard",
+            "soft"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Source Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "constraint_id",
+        "statement"
+      ],
+      "title": "CanonConstraint",
+      "type": "object"
+    },
+    "ChapterSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "ref_id": {
+          "title": "Ref Id",
+          "type": "string"
+        },
+        "title": {
+          "default": "",
+          "title": "Title",
+          "type": "string"
+        },
+        "locator": {
+          "default": "",
+          "title": "Locator",
+          "type": "string"
+        },
+        "summary": {
+          "default": "",
+          "title": "Summary",
+          "type": "string"
+        },
+        "characters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Characters",
+          "type": "array"
+        },
+        "key_events": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Key Events",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "title": "ChapterSummary",
+      "type": "object"
+    },
+    "CharacterAnalysis": {
+      "additionalProperties": false,
+      "properties": {
+        "character_id": {
+          "title": "Character Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "role": {
+          "default": "",
+          "title": "Role",
+          "type": "string"
+        },
+        "summary": {
+          "default": "",
+          "title": "Summary",
+          "type": "string"
+        },
+        "appearance": {
+          "default": "",
+          "title": "Appearance",
+          "type": "string"
+        },
+        "personality": {
+          "default": "",
+          "title": "Personality",
+          "type": "string"
+        },
+        "speech_style": {
+          "default": "",
+          "title": "Speech Style",
+          "type": "string"
+        },
+        "motivation": {
+          "default": "",
+          "title": "Motivation",
+          "type": "string"
+        },
+        "arc": {
+          "default": "",
+          "title": "Arc",
+          "type": "string"
+        },
+        "relationships": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Relationships",
+          "type": "array"
+        },
+        "iconic_lines": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Iconic Lines",
+          "type": "array"
+        },
+        "visual_cues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Visual Cues",
+          "type": "array"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "character_id",
+        "name"
+      ],
+      "title": "CharacterAnalysis",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "locator": {
+          "default": "",
+          "title": "Locator",
+          "type": "string"
+        },
+        "quote": {
+          "default": "",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "IconicScene": {
+      "additionalProperties": false,
+      "properties": {
+        "scene_id": {
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Source Refs",
+          "type": "array"
+        },
+        "why_it_matters": {
+          "default": "",
+          "title": "Why It Matters",
+          "type": "string"
+        },
+        "adaptation_priority": {
+          "default": "should_keep",
+          "enum": [
+            "must_keep",
+            "should_keep",
+            "optional"
+          ],
+          "title": "Adaptation Priority",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scene_id",
+        "name"
+      ],
+      "title": "IconicScene",
+      "type": "object"
+    },
+    "LocationEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "time_variants": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Time Variants",
+          "type": "array"
+        },
+        "visual_cues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Visual Cues",
+          "type": "array"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "location_id",
+        "name"
+      ],
+      "title": "LocationEntry",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "TimelineEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "order": {
+          "title": "Order",
+          "type": "integer"
+        },
+        "event": {
+          "title": "Event",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Source Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "order",
+        "event"
+      ],
+      "title": "TimelineEvent",
+      "type": "object"
+    },
+    "WorldAnalysis": {
+      "additionalProperties": false,
+      "properties": {
+        "setting": {
+          "default": "",
+          "title": "Setting",
+          "type": "string"
+        },
+        "rules": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Rules",
+          "type": "array"
+        },
+        "locations": {
+          "items": {
+            "$ref": "#/$defs/LocationEntry"
+          },
+          "title": "Locations",
+          "type": "array"
+        },
+        "terminology": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Terminology",
+          "type": "array"
+        }
+      },
+      "title": "WorldAnalysis",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "sources_used": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Sources Used",
+      "type": "array"
+    },
+    "logline": {
+      "default": "",
+      "title": "Logline",
+      "type": "string"
+    },
+    "synopsis_short": {
+      "default": "",
+      "title": "Synopsis Short",
+      "type": "string"
+    },
+    "synopsis_long": {
+      "default": "",
+      "title": "Synopsis Long",
+      "type": "string"
+    },
+    "chapter_index": {
+      "items": {
+        "$ref": "#/$defs/ChapterSummary"
+      },
+      "title": "Chapter Index",
+      "type": "array"
+    },
+    "characters": {
+      "items": {
+        "$ref": "#/$defs/CharacterAnalysis"
+      },
+      "title": "Characters",
+      "type": "array"
+    },
+    "world": {
+      "$ref": "#/$defs/WorldAnalysis"
+    },
+    "themes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Themes",
+      "type": "array"
+    },
+    "motifs": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Motifs",
+      "type": "array"
+    },
+    "timeline": {
+      "items": {
+        "$ref": "#/$defs/TimelineEvent"
+      },
+      "title": "Timeline",
+      "type": "array"
+    },
+    "iconic_scenes": {
+      "items": {
+        "$ref": "#/$defs/IconicScene"
+      },
+      "title": "Iconic Scenes",
+      "type": "array"
+    },
+    "canon_constraints": {
+      "items": {
+        "$ref": "#/$defs/CanonConstraint"
+      },
+      "title": "Canon Constraints",
+      "type": "array"
+    },
+    "adaptation_risks": {
+      "items": {
+        "$ref": "#/$defs/AdaptationRisk"
+      },
+      "title": "Adaptation Risks",
+      "type": "array"
+    },
+    "open_questions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Open Questions",
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id"
+  ],
+  "title": "SourceAnalysis",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

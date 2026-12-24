@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "demo-short",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "adaptation_policy": {
+    "faithfulness": "balanced",
+    "tone": "安静、温柔、怀旧；夏日空气感",
+    "target_audience": "全年龄向短片观众",
+    "must_keep": [
+      "旧车站与风铃",
+      "旧车票与“远方”",
+      "唯一台词“还在啊”",
+      "画外汽笛"
+    ],
+    "may_change": [
+      "内心回忆改为道具与动作外化",
+      "增加镜头运动"
+    ],
+    "forbidden": [
+      "增加新角色",
+      "让火车入画",
+      "增加旁白或额外台词"
+    ],
+    "adaptation_notes": "12 秒无旁白短片：以 3 个 cut 的有限动画呈现，保留原文的留白。"
+  },
+  "characters": [
+    {
+      "character_id": "CH-001",
+      "name": "阿澈",
+      "role": "protagonist",
+      "identity_notes": "十六岁少女；深蓝齐耳短发、左眼下小泪痣；浅蓝连衣裙、白圆领、浅蓝缎带；白帆布鞋。",
+      "personality_notes": "安静、念旧；情绪以眼神和微笑表达。",
+      "speech_style": "轻声、简短。",
+      "relationships": [
+        "妈妈（回忆中提及，不出场）"
+      ],
+      "arc": "平静回望 → 怔住 → 微笑释然。",
+      "must_match_features": [
+        "深蓝齐耳短发",
+        "白色发夹",
+        "浅蓝连衣裙",
+        "左眼下泪痣"
+      ],
+      "design_notes": "以可拆件的简洁正面/侧面造型为主，避免繁复花纹，方便有限动画。"
+    }
+  ],
+  "world": {
+    "setting_summary": "现代南方小镇的废弃旧车站，盛夏午后。",
+    "rules": [],
+    "locations": [
+      {
+        "location_id": "LOC-001",
+        "name": "旧车站月台",
+        "description": "木造屋檐、旧站牌、风铃、铁轨与夏日原野。",
+        "time_variants": [
+          "afternoon"
+        ],
+        "visual_cues": [
+          "木檐",
+          "风铃",
+          "站牌",
+          "铁轨"
+        ],
+        "evidence": []
+      }
+    ],
+    "glossary": [
+      "风铃",
+      "旧站牌",
+      "旧车票",
+      "汽笛"
+    ]
+  },
+  "themes": [
+    "时间与记忆",
+    "告别与成长",
+    "日常中的温柔"
+  ],
+  "motifs": [
+    "风铃",
+    "旧车票",
+    "蝉鸣",
+    "汽笛",
+    "阳光"
+  ],
+  "continuity_rules": [
+    "全片保持盛夏午后光线方向：主光来自画面右上方。",
+    "阿澈的发夹始终在画面左侧（角色左耳上方）。",
+    "旧车票为褪色米黄色，印有“远方”二字与十年前日期。"
+  ],
+  "style_guide": {
+    "art_style": "日式赛璐璐平涂 + 柔和夏日滤镜",
+    "line_weight": "均匀细线，外轮廓略粗于内部线",
+    "shading": "两段式硬阴影，暖黄高光",
+    "color_mood": "天蓝 + 暖黄 + 木色，整体低饱和",
+    "camera_language": "固定镜头与缓慢推近为主，少用手持",
+    "reference_notes": "空气感、逆光、透明感"
+  },
+  "do_not_change": [
+    "CANON-01",
+    "CANON-02"
+  ]
+}

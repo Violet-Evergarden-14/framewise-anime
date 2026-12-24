@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1.0",
+  "target": "douga:C002",
+  "passed": true,
+  "checks": [
+    {
+      "name": "every_frame_has_drawing",
+      "passed": true,
+      "detail": "72/72",
+      "severity": "error"
+    },
+    {
+      "name": "all_drawing_files_readable",
+      "passed": true,
+      "detail": "",
+      "severity": "error"
+    },
+    {
+      "name": "every_drawing_used",
+      "passed": true,
+      "detail": "",
+      "severity": "error"
+    },
+    {
+      "name": "no_interp_failures",
+      "passed": true,
+      "detail": "",
+      "severity": "error"
+    },
+    {
+      "name": "douga_lineart_not_blank",
+      "passed": true,
+      "detail": "31 张正常",
+      "severity": "error"
+    }
+  ],
+  "issues": [],
+  "provenance": {
+    "generator": "code",
+    "provider": "local",
+    "created_at": "2026-12-24T07:31:20Z",
+    "attempt": 1,
+    "notes": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "kind": "novel",
+      "filename": "sources/SRC-001__风铃与旧车站.md",
+      "sha256": "3d8b2f9ef31bc48afbf3cb9d7a05e4dc3d444d713d72813803a0bc97763cf870",
+      "bytes": 838,
+      "added_at": "2026-12-24T07:30:45Z",
+      "notes": "内置 demo 原作（mock 场景）"
+    }
+  ]
+}

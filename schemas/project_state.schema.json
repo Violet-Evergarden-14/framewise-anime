@@ -1,0 +1,169 @@
+{
+  "$defs": {
+    "CutState": {
+      "additionalProperties": false,
+      "properties": {
+        "cut_id": {
+          "title": "Cut Id",
+          "type": "string"
+        },
+        "stages": {
+          "additionalProperties": {
+            "enum": [
+              "pending",
+              "running",
+              "done",
+              "rework",
+              "skipped"
+            ],
+            "type": "string"
+          },
+          "title": "Stages",
+          "type": "object"
+        },
+        "gates": {
+          "additionalProperties": {
+            "enum": [
+              "none",
+              "awaiting_review",
+              "approved",
+              "changes_requested"
+            ],
+            "type": "string"
+          },
+          "title": "Gates",
+          "type": "object"
+        },
+        "attempts": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Attempts",
+          "type": "object"
+        },
+        "reworks": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Reworks",
+          "type": "object"
+        },
+        "approved": {
+          "default": false,
+          "title": "Approved",
+          "type": "boolean"
+        },
+        "locked": {
+          "default": false,
+          "title": "Locked",
+          "type": "boolean"
+        },
+        "assignee": {
+          "default": "",
+          "title": "Assignee",
+          "type": "string"
+        },
+        "due_date": {
+          "default": "",
+          "title": "Due Date",
+          "type": "string"
+        },
+        "production_notes": {
+          "default": "",
+          "title": "Production Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cut_id"
+      ],
+      "title": "CutState",
+      "type": "object"
+    },
+    "EpisodeState": {
+      "additionalProperties": false,
+      "properties": {
+        "episode_id": {
+          "default": "ep01",
+          "title": "Episode Id",
+          "type": "string"
+        },
+        "stages": {
+          "additionalProperties": {
+            "enum": [
+              "pending",
+              "running",
+              "done",
+              "rework",
+              "skipped"
+            ],
+            "type": "string"
+          },
+          "title": "Stages",
+          "type": "object"
+        },
+        "gates": {
+          "additionalProperties": {
+            "enum": [
+              "none",
+              "awaiting_review",
+              "approved",
+              "changes_requested"
+            ],
+            "type": "string"
+          },
+          "title": "Gates",
+          "type": "object"
+        },
+        "reworks": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Reworks",
+          "type": "object"
+        },
+        "cuts": {
+          "additionalProperties": {
+            "$ref": "#/$defs/CutState"
+          },
+          "title": "Cuts",
+          "type": "object"
+        },
+        "cuts_instantiated": {
+          "default": false,
+          "title": "Cuts Instantiated",
+          "type": "boolean"
+        }
+      },
+      "title": "EpisodeState",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "updated_at": {
+      "default": "",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "episode": {
+      "$ref": "#/$defs/EpisodeState"
+    }
+  },
+  "required": [
+    "project_id"
+  ],
+  "title": "ProjectState",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

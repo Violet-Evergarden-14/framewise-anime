@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "demo-short",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "total_episodes": 1,
+  "arc_summary": "单集短片：回到 → 接住 → 释然。",
+  "episodes": [
+    {
+      "episode_id": "ep01",
+      "title": "风铃与旧车站",
+      "logline": "少女回到废弃旧车站，接住一张十年前的车票。",
+      "source_refs": [
+        "SRC-001"
+      ],
+      "target_duration_sec": 12.0,
+      "beats": [
+        "阿澈回到旧车站（全景缓推）",
+        "风铃响、车票飘落（特写）",
+        "接住车票、微笑回头（中景）"
+      ],
+      "characters": [
+        "CH-001"
+      ],
+      "cliffhanger": ""
+    }
+  ]
+}

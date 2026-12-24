@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C003",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:31:47Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "layout_version": 1,
+  "drawings": [
+    {
+      "drawing_ref": "G1",
+      "drawing_no": 1,
+      "file": "episodes/ep01/cuts/C003/genga/v1_G1.png",
+      "pose": "阿澈接住飘落的车票，低头看向手心",
+      "expression": "专注",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G2",
+      "drawing_no": 2,
+      "file": "episodes/ep01/cuts/C003/genga/v1_G2.png",
+      "pose": "看清票面，微微怔住",
+      "expression": "惊讶",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G3",
+      "drawing_no": 3,
+      "file": "episodes/ep01/cuts/C003/genga/v1_G3.png",
+      "pose": "把车票贴向胸口，抬眼",
+      "expression": "轻声",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G4",
+      "drawing_no": 4,
+      "file": "episodes/ep01/cuts/C003/genga/v1_G4.png",
+      "pose": "回头看向镜头，微笑",
+      "expression": "微笑",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G5",
+      "drawing_no": 5,
+      "file": "episodes/ep01/cuts/C003/genga/v1_G5.png",
+      "pose": "风吹动裙摆与短发，定格",
+      "expression": "微笑",
+      "notes": ""
+    }
+  ],
+  "timesheet_file": "episodes/ep01/cuts/C003/genga/timesheet_v1.json",
+  "prompt": "anime key animation drawing (genga), cut C003, clean black lineart on white, follow the approved layout, character on model, pose: 阿澈接住飘落的旧车票，低头看了一眼，把车票贴在胸口，回头微笑。远处汽笛。",
+  "refs": [
+    "episodes/ep01/cuts/C003/layout/layout_v1.png",
+    "assets/characters/CH-001/v1_front.png",
+    "assets/characters/CH-001/v1_expr_0.png"
+  ],
+  "review_feedback": ""
+}

@@ -1,0 +1,3206 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C003",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "code",
+    "provider": "local",
+    "created_at": "2026-12-24T07:32:33Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "color_design_ref": "assets/characters/CH-001/sheet.json",
+  "drawings": [
+    {
+      "drawing_ref": "G1",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G1_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G1_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G1_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G1_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G1_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "G1"
+    },
+    {
+      "drawing_ref": "I000-029-01",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-01_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-01_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-01_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-01_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-01_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-01"
+    },
+    {
+      "drawing_ref": "I000-029-02",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-02_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-02_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-02_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-02_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-02_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-02"
+    },
+    {
+      "drawing_ref": "I000-029-03",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-03_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-03_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-03_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-03_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-03_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-03"
+    },
+    {
+      "drawing_ref": "I000-029-04",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-04_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-04_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-04_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-04_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-04_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-04"
+    },
+    {
+      "drawing_ref": "I000-029-05",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-05_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-05_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-05_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-05_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-05_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-05"
+    },
+    {
+      "drawing_ref": "I000-029-06",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-06_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-06_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-06_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-06_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-06_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-06"
+    },
+    {
+      "drawing_ref": "I000-029-07",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-07_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-07_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-07_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-07_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-07_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-07"
+    },
+    {
+      "drawing_ref": "I000-029-08",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-08_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-08_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-08_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-08_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-08_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-08"
+    },
+    {
+      "drawing_ref": "I000-029-09",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-09_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-09_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-09_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-09_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-09_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-09"
+    },
+    {
+      "drawing_ref": "I000-029-10",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-10_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-10_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-10_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-10_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-10_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-10"
+    },
+    {
+      "drawing_ref": "I000-029-11",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-11_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-11_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-11_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-11_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-11_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-11"
+    },
+    {
+      "drawing_ref": "I000-029-12",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-12_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-12_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-12_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-12_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-12_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-12"
+    },
+    {
+      "drawing_ref": "I000-029-13",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-13_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-13_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-13_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-13_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-13_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-13"
+    },
+    {
+      "drawing_ref": "I000-029-14",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-14_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-14_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-14_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-14_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I000-029-14_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I000-029-14"
+    },
+    {
+      "drawing_ref": "G2",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G2_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G2_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G2_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G2_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G2_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "G2"
+    },
+    {
+      "drawing_ref": "I029-055-01",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-01_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-01_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-01_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-01_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-01_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-01"
+    },
+    {
+      "drawing_ref": "I029-055-02",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-02_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-02_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-02_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-02_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-02_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-02"
+    },
+    {
+      "drawing_ref": "I029-055-03",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-03_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-03_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-03_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-03_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-03_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-03"
+    },
+    {
+      "drawing_ref": "I029-055-04",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-04_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-04_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-04_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-04_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-04_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-04"
+    },
+    {
+      "drawing_ref": "I029-055-05",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-05_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-05_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-05_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-05_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-05_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-05"
+    },
+    {
+      "drawing_ref": "I029-055-06",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-06_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-06_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-06_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-06_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-06_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-06"
+    },
+    {
+      "drawing_ref": "I029-055-07",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-07_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-07_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-07_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-07_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-07_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-07"
+    },
+    {
+      "drawing_ref": "I029-055-08",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-08_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-08_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-08_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-08_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-08_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-08"
+    },
+    {
+      "drawing_ref": "I029-055-09",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-09_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-09_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-09_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-09_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-09_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-09"
+    },
+    {
+      "drawing_ref": "I029-055-10",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-10_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-10_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-10_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-10_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-10_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-10"
+    },
+    {
+      "drawing_ref": "I029-055-11",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-11_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-11_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-11_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-11_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-11_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-11"
+    },
+    {
+      "drawing_ref": "I029-055-12",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-12_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-12_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-12_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-12_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I029-055-12_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I029-055-12"
+    },
+    {
+      "drawing_ref": "G3",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G3_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G3_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G3_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G3_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G3_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "G3"
+    },
+    {
+      "drawing_ref": "I055-084-01",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-01_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-01_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-01_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-01_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-01_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-01"
+    },
+    {
+      "drawing_ref": "I055-084-02",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-02_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-02_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-02_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-02_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-02_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-02"
+    },
+    {
+      "drawing_ref": "I055-084-03",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-03_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-03_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-03_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-03_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-03_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-03"
+    },
+    {
+      "drawing_ref": "I055-084-04",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-04_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-04_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-04_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-04_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-04_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-04"
+    },
+    {
+      "drawing_ref": "I055-084-05",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-05_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-05_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-05_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-05_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-05_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-05"
+    },
+    {
+      "drawing_ref": "I055-084-06",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-06_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-06_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-06_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-06_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-06_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-06"
+    },
+    {
+      "drawing_ref": "I055-084-07",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-07_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-07_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-07_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-07_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-07_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-07"
+    },
+    {
+      "drawing_ref": "I055-084-08",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-08_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-08_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-08_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-08_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-08_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-08"
+    },
+    {
+      "drawing_ref": "I055-084-09",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-09_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-09_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-09_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-09_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-09_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-09"
+    },
+    {
+      "drawing_ref": "I055-084-10",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-10_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-10_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-10_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-10_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-10_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-10"
+    },
+    {
+      "drawing_ref": "I055-084-11",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-11_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-11_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-11_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-11_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-11_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-11"
+    },
+    {
+      "drawing_ref": "I055-084-12",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-12_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-12_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-12_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-12_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-12_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-12"
+    },
+    {
+      "drawing_ref": "I055-084-13",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-13_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-13_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-13_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-13_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-13_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-13"
+    },
+    {
+      "drawing_ref": "I055-084-14",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-14_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-14_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-14_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-14_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I055-084-14_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I055-084-14"
+    },
+    {
+      "drawing_ref": "G4",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G4_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G4_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G4_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G4_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G4_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "G4"
+    },
+    {
+      "drawing_ref": "I084-106-01",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-01_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-01_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-01_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-01_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-01_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-01"
+    },
+    {
+      "drawing_ref": "I084-106-02",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-02_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-02_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-02_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-02_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-02_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-02"
+    },
+    {
+      "drawing_ref": "I084-106-03",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-03_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-03_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-03_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-03_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-03_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-03"
+    },
+    {
+      "drawing_ref": "I084-106-04",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-04_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-04_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-04_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-04_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-04_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-04"
+    },
+    {
+      "drawing_ref": "I084-106-05",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-05_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-05_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-05_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-05_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-05_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-05"
+    },
+    {
+      "drawing_ref": "I084-106-06",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-06_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-06_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-06_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-06_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-06_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-06"
+    },
+    {
+      "drawing_ref": "I084-106-07",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-07_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-07_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-07_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-07_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-07_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-07"
+    },
+    {
+      "drawing_ref": "I084-106-08",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-08_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-08_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-08_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-08_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-08_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-08"
+    },
+    {
+      "drawing_ref": "I084-106-09",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-09_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-09_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-09_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-09_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-09_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-09"
+    },
+    {
+      "drawing_ref": "I084-106-10",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-10_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-10_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-10_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-10_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_I084-106-10_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "I084-106-10"
+    },
+    {
+      "drawing_ref": "G5",
+      "files": [
+        {
+          "role": "combined",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G5_color.png",
+          "title": "上色成稿",
+          "z": 99,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "model",
+          "note": ""
+        },
+        {
+          "role": "color",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G5_base.png",
+          "title": "底色平涂",
+          "z": 10,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "shadow",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G5_shadow.png",
+          "title": "阴影",
+          "z": 20,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "highlight",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G5_highlight.png",
+          "title": "高光",
+          "z": 30,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        },
+        {
+          "role": "line",
+          "file": "episodes/ep01/cuts/C003/finish/v1_G5_line.png",
+          "title": "线稿",
+          "z": 50,
+          "opacity": 1.0,
+          "blend": "normal",
+          "method": "code",
+          "note": "由线稿逐层搭建"
+        }
+      ],
+      "palette_checked": true,
+      "stacked": true,
+      "line_source": "G5"
+    }
+  ]
+}

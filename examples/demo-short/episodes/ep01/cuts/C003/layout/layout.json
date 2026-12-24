@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C003",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:31:47Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "files": [
+    "episodes/ep01/cuts/C003/layout/layout_v1.png"
+  ],
+  "prompt": "anime layout drawing, cut C003, MS shot, eye_level angle, camera PAN, 阿澈接住飘落的旧车票，低头看了一眼，把车票贴在胸口，回头微笑。远处汽笛。, clean blue-pencil layout, include character placement, perspective and background guides",
+  "refs": [
+    "assets/characters/CH-001/v1_front.png",
+    "assets/characters/CH-001/v1_expr_0.png"
+  ],
+  "camera": {
+    "frame": "16:9",
+    "horizon": "0.50",
+    "perspective": "one-point",
+    "move": "PAN"
+  },
+  "subjects": [
+    {
+      "character_id": "CH-001",
+      "position": "画面水平 62% 处",
+      "scale": "半身（占画高 52%）",
+      "facing": "面向画左/仰望",
+      "pose_note": "接住车票，低头，回头"
+    }
+  ],
+  "background_notes": "人物位于画面中右，半身（腰上）；车票位于画面中心偏下。"
+}

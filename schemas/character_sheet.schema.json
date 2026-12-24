@@ -1,0 +1,202 @@
+{
+  "$defs": {
+    "PaletteColor": {
+      "additionalProperties": false,
+      "properties": {
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "hex": {
+          "default": "#000000",
+          "title": "Hex",
+          "type": "string"
+        },
+        "usage": {
+          "default": "",
+          "title": "Usage",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slot"
+      ],
+      "title": "PaletteColor",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "SheetImage": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "file": {
+          "title": "File",
+          "type": "string"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "file"
+      ],
+      "title": "SheetImage",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "asset_id": {
+      "title": "Asset Id",
+      "type": "string"
+    },
+    "character_id": {
+      "title": "Character Id",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "role": {
+      "default": "",
+      "title": "Role",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "proportions": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Proportions",
+      "type": "object"
+    },
+    "features": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Features",
+      "type": "array"
+    },
+    "palette": {
+      "items": {
+        "$ref": "#/$defs/PaletteColor"
+      },
+      "title": "Palette",
+      "type": "array"
+    },
+    "line_color": {
+      "default": "#1A1A1A",
+      "title": "Line Color",
+      "type": "string"
+    },
+    "turnaround": {
+      "items": {
+        "$ref": "#/$defs/SheetImage"
+      },
+      "title": "Turnaround",
+      "type": "array"
+    },
+    "expressions": {
+      "items": {
+        "$ref": "#/$defs/SheetImage"
+      },
+      "title": "Expressions",
+      "type": "array"
+    },
+    "poses": {
+      "items": {
+        "$ref": "#/$defs/SheetImage"
+      },
+      "title": "Poses",
+      "type": "array"
+    },
+    "consistency_anchors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Consistency Anchors",
+      "type": "array"
+    },
+    "avoid": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Avoid",
+      "type": "array"
+    },
+    "prompt_positive": {
+      "default": "",
+      "title": "Prompt Positive",
+      "type": "string"
+    },
+    "prompt_negative": {
+      "default": "",
+      "title": "Prompt Negative",
+      "type": "string"
+    }
+  },
+  "required": [
+    "asset_id",
+    "character_id",
+    "name"
+  ],
+  "title": "CharacterSheet",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

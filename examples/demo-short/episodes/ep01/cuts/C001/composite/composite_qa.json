@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "target": "cut:C001",
+  "passed": true,
+  "checks": [
+    {
+      "name": "frames_rendered",
+      "passed": true,
+      "detail": "96/96",
+      "severity": "error"
+    },
+    {
+      "name": "frame_files_written",
+      "passed": true,
+      "detail": "96/96",
+      "severity": "error"
+    },
+    {
+      "name": "cut_video_encoded",
+      "passed": true,
+      "detail": "",
+      "severity": "error"
+    },
+    {
+      "name": "cut_video_exists",
+      "passed": true,
+      "detail": "D:\\Projects\\sakuga\\examples\\demo-short\\episodes\\ep01\\cuts\\C001\\composite\\cut.mp4",
+      "severity": "error"
+    }
+  ],
+  "issues": [],
+  "provenance": {
+    "generator": "code",
+    "provider": "local",
+    "created_at": "2026-12-24T07:31:19Z",
+    "attempt": 1,
+    "notes": ""
+  }
+}

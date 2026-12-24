@@ -1,0 +1,134 @@
+{
+  "$defs": {
+    "DougaDrawing": {
+      "additionalProperties": false,
+      "properties": {
+        "drawing_ref": {
+          "title": "Drawing Ref",
+          "type": "string"
+        },
+        "file": {
+          "default": "",
+          "title": "File",
+          "type": "string"
+        },
+        "source": {
+          "default": "genga",
+          "enum": [
+            "genga",
+            "inbetween_interp",
+            "inbetween_model",
+            "inbetween_human"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "frames": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Frames",
+          "type": "array"
+        },
+        "qa_passed": {
+          "default": true,
+          "title": "Qa Passed",
+          "type": "boolean"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "drawing_ref"
+      ],
+      "title": "DougaDrawing",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "cut_id": {
+      "title": "Cut Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "timesheet_version": {
+      "default": 1,
+      "title": "Timesheet Version",
+      "type": "integer"
+    },
+    "drawings": {
+      "items": {
+        "$ref": "#/$defs/DougaDrawing"
+      },
+      "title": "Drawings",
+      "type": "array"
+    },
+    "interp_failures": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Interp Failures",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cut_id",
+    "episode_id"
+  ],
+  "title": "DougaArtifact",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

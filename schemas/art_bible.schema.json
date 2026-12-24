@@ -1,0 +1,242 @@
+{
+  "$defs": {
+    "ColorScriptEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "scene_id": {
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "mood": {
+          "default": "",
+          "title": "Mood",
+          "type": "string"
+        },
+        "palette": {
+          "items": {
+            "$ref": "#/$defs/PaletteColor"
+          },
+          "title": "Palette",
+          "type": "array"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scene_id"
+      ],
+      "title": "ColorScriptEntry",
+      "type": "object"
+    },
+    "LocationDesign": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "time_of_day": {
+          "default": "",
+          "title": "Time Of Day",
+          "type": "string"
+        },
+        "palette": {
+          "items": {
+            "$ref": "#/$defs/PaletteColor"
+          },
+          "title": "Palette",
+          "type": "array"
+        },
+        "palette_by_time": {
+          "additionalProperties": {
+            "items": {
+              "$ref": "#/$defs/PaletteColor"
+            },
+            "type": "array"
+          },
+          "title": "Palette By Time",
+          "type": "object"
+        },
+        "reference_files": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reference Files",
+          "type": "array"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "location_id",
+        "name"
+      ],
+      "title": "LocationDesign",
+      "type": "object"
+    },
+    "PaletteColor": {
+      "additionalProperties": false,
+      "properties": {
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "hex": {
+          "default": "#000000",
+          "title": "Hex",
+          "type": "string"
+        },
+        "usage": {
+          "default": "",
+          "title": "Usage",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slot"
+      ],
+      "title": "PaletteColor",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "StyleGuide": {
+      "additionalProperties": false,
+      "properties": {
+        "art_style": {
+          "default": "",
+          "title": "Art Style",
+          "type": "string"
+        },
+        "line_weight": {
+          "default": "",
+          "title": "Line Weight",
+          "type": "string"
+        },
+        "shading": {
+          "default": "",
+          "title": "Shading",
+          "type": "string"
+        },
+        "color_mood": {
+          "default": "",
+          "title": "Color Mood",
+          "type": "string"
+        },
+        "camera_language": {
+          "default": "",
+          "title": "Camera Language",
+          "type": "string"
+        },
+        "reference_notes": {
+          "default": "",
+          "title": "Reference Notes",
+          "type": "string"
+        }
+      },
+      "title": "StyleGuide",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "style_guide": {
+      "$ref": "#/$defs/StyleGuide"
+    },
+    "color_script": {
+      "items": {
+        "$ref": "#/$defs/ColorScriptEntry"
+      },
+      "title": "Color Script",
+      "type": "array"
+    },
+    "locations": {
+      "items": {
+        "$ref": "#/$defs/LocationDesign"
+      },
+      "title": "Locations",
+      "type": "array"
+    },
+    "art_board_files": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Art Board Files",
+      "type": "array"
+    },
+    "notes": {
+      "default": "",
+      "title": "Notes",
+      "type": "string"
+    }
+  },
+  "required": [
+    "project_id"
+  ],
+  "title": "ArtBible",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

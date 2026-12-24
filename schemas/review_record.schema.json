@@ -1,0 +1,143 @@
+{
+  "$defs": {
+    "Correction": {
+      "additionalProperties": false,
+      "properties": {
+        "severity": {
+          "default": "red",
+          "enum": [
+            "red",
+            "yellow"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "region": {
+          "default": "",
+          "title": "Region",
+          "type": "string"
+        },
+        "drawing_ref": {
+          "default": "",
+          "title": "Drawing Ref",
+          "type": "string"
+        },
+        "instruction": {
+          "default": "",
+          "title": "Instruction",
+          "type": "string"
+        },
+        "target_stage": {
+          "default": "",
+          "title": "Target Stage",
+          "type": "string"
+        }
+      },
+      "title": "Correction",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "review_id": {
+      "default": "",
+      "title": "Review Id",
+      "type": "string"
+    },
+    "gate": {
+      "title": "Gate",
+      "type": "string"
+    },
+    "target_type": {
+      "default": "episode",
+      "enum": [
+        "episode",
+        "cut"
+      ],
+      "title": "Target Type",
+      "type": "string"
+    },
+    "target_id": {
+      "default": "",
+      "title": "Target Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "default": "ep01",
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "decision": {
+      "default": "approve",
+      "enum": [
+        "approve",
+        "request_changes"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "reviewer": {
+      "default": "",
+      "title": "Reviewer",
+      "type": "string"
+    },
+    "reviewer_role": {
+      "default": "",
+      "title": "Reviewer Role",
+      "type": "string"
+    },
+    "notes": {
+      "default": "",
+      "title": "Notes",
+      "type": "string"
+    },
+    "corrections": {
+      "items": {
+        "$ref": "#/$defs/Correction"
+      },
+      "title": "Corrections",
+      "type": "array"
+    },
+    "target_stage": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target Stage"
+    },
+    "artifact_version": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Artifact Version"
+    },
+    "auto_simulated": {
+      "default": false,
+      "title": "Auto Simulated",
+      "type": "boolean"
+    },
+    "created_at": {
+      "default": "",
+      "title": "Created At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "gate"
+  ],
+  "title": "ReviewRecord",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

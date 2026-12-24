@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C003",
+  "episode_id": "ep01",
+  "updated_at": "2026-12-24T07:35:52Z",
+  "issues": [
+    {
+      "issue_id": "I001",
+      "stage": "finish",
+      "drawing_ref": "G1",
+      "file": "episodes/ep01/cuts/C003/finish/v1_G1_base.png",
+      "artifact_version": 1,
+      "code": "fill_hole",
+      "source": "deterministic",
+      "title": "底色漏涂：服装主色",
+      "detail": "线稿围出的闭合区域里没有涂色（面积 6206 px）。按周围颜色判断应填色指定「outfit_main」#E9F1F8。",
+      "severity": "S2",
+      "region": {
+        "x": 0.4508,
+        "y": 0.5306,
+        "w": 0.0984,
+        "h": 0.0986
+      },
+      "fix_kind": "fill",
+      "fix_params": {
+        "slot": "outfit_main",
+        "hex": "#E9F1F8",
+        "bbox_px": [
+          582,
+          387,
+          116,
+          61
+        ]
+      },
+      "status": "open",
+      "fix_note": "",
+      "fingerprint": "ccb9a0b42b77",
+      "created_at": "2026-12-24T07:32:33Z",
+      "resolved_at": ""
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-24T07:32:33Z",
+      "action": "found",
+      "issue_id": "I001",
+      "detail": "底色漏涂：服装主色 线稿围出的闭合区域里没有涂色（面积 6206 px）。按周围颜色判断应填色指定「outfit_main」#E9F1F8。"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "project_id": "demo-short",
+  "updated_at": "2026-12-24T07:32:43Z",
+  "episode": {
+    "episode_id": "ep01",
+    "stages": {
+      "source_analysis": "done",
+      "adaptation": "done",
+      "screenplay": "done",
+      "storyboard": "done",
+      "design": "done",
+      "assembly": "pending"
+    },
+    "gates": {
+      "source": "approved",
+      "script": "approved",
+      "storyboard": "approved",
+      "design": "approved",
+      "final": "none"
+    },
+    "reworks": {
+      "source": 0,
+      "script": 0,
+      "storyboard": 0,
+      "design": 0,
+      "final": 0
+    },
+    "cuts": {
+      "C001": {
+        "cut_id": "C001",
+        "stages": {
+          "layout": "done",
+          "genga": "done",
+          "background": "done",
+          "douga": "done",
+          "finish": "done",
+          "composite": "done"
+        },
+        "gates": {
+          "layout": "approved",
+          "genga": "approved",
+          "cut": "approved"
+        },
+        "attempts": {
+          "layout": 1,
+          "genga": 1,
+          "background": 1,
+          "douga": 1,
+          "finish": 1,
+          "composite": 1
+        },
+        "reworks": {
+          "layout": 0,
+          "genga": 0,
+          "cut": 0
+        },
+        "approved": true,
+        "locked": false,
+        "assignee": "",
+        "due_date": "",
+        "production_notes": ""
+      },
+      "C002": {
+        "cut_id": "C002",
+        "stages": {
+          "layout": "done",
+          "genga": "done",
+          "background": "done",
+          "douga": "done",
+          "finish": "done",
+          "composite": "done"
+        },
+        "gates": {
+          "layout": "approved",
+          "genga": "approved",
+          "cut": "approved"
+        },
+        "attempts": {
+          "layout": 1,
+          "genga": 1,
+          "background": 1,
+          "douga": 1,
+          "finish": 1,
+          "composite": 1
+        },
+        "reworks": {
+          "layout": 0,
+          "genga": 0,
+          "cut": 0
+        },
+        "approved": true,
+        "locked": false,
+        "assignee": "",
+        "due_date": "",
+        "production_notes": ""
+      },
+      "C003": {
+        "cut_id": "C003",
+        "stages": {
+          "layout": "done",
+          "genga": "done",
+          "background": "done",
+          "douga": "done",
+          "finish": "done",
+          "composite": "done"
+        },
+        "gates": {
+          "layout": "approved",
+          "genga": "approved",
+          "cut": "awaiting_review"
+        },
+        "attempts": {
+          "layout": 1,
+          "genga": 1,
+          "background": 1,
+          "douga": 1,
+          "finish": 1,
+          "composite": 1
+        },
+        "reworks": {
+          "layout": 0,
+          "genga": 0,
+          "cut": 0
+        },
+        "approved": false,
+        "locked": false,
+        "assignee": "",
+        "due_date": "",
+        "production_notes": ""
+      }
+    },
+    "cuts_instantiated": true
+  }
+}

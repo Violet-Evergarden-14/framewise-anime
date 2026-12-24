@@ -1,0 +1,101 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "demo-short",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "style_guide": {
+    "art_style": "日式赛璐璐平涂 + 柔和夏日滤镜",
+    "line_weight": "均匀细线，外轮廓略粗于内部线",
+    "shading": "两段式硬阴影，暖黄高光",
+    "color_mood": "天蓝 + 暖黄 + 木色，整体低饱和",
+    "camera_language": "固定镜头与缓慢推近为主，少用手持",
+    "reference_notes": "空气感、逆光、透明感"
+  },
+  "color_script": [
+    {
+      "scene_id": "S01",
+      "mood": "盛夏午后的温暖与怀旧",
+      "palette": [
+        {
+          "slot": "sky_top",
+          "name": "天空上部",
+          "hex": "#7FB7E8",
+          "usage": ""
+        },
+        {
+          "slot": "sky_bottom",
+          "name": "天空下部",
+          "hex": "#E2F2FA",
+          "usage": ""
+        },
+        {
+          "slot": "ground",
+          "name": "月台地面",
+          "hex": "#B49A7A",
+          "usage": ""
+        },
+        {
+          "slot": "roof",
+          "name": "屋檐",
+          "hex": "#8A5A44",
+          "usage": ""
+        },
+        {
+          "slot": "wood",
+          "name": "木柱",
+          "hex": "#A97B5B",
+          "usage": ""
+        },
+        {
+          "slot": "accent",
+          "name": "风铃/高光",
+          "hex": "#F2E3B8",
+          "usage": ""
+        }
+      ],
+      "notes": "整体暖黄，阴影偏紫灰；天空保留清新蓝。"
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "LOC-001",
+      "name": "旧车站月台",
+      "description": "木造屋檐的旧车站月台：屋檐、木柱、旧站牌、铁轨与远方原野。",
+      "time_of_day": "afternoon",
+      "palette": [
+        {
+          "slot": "ground",
+          "name": "月台",
+          "hex": "#B49A7A",
+          "usage": ""
+        },
+        {
+          "slot": "roof",
+          "name": "屋檐",
+          "hex": "#8A5A44",
+          "usage": ""
+        },
+        {
+          "slot": "wood",
+          "name": "木柱",
+          "hex": "#A97B5B",
+          "usage": ""
+        }
+      ],
+      "palette_by_time": {},
+      "reference_files": [
+        "assets/art/artboard_LOC-001_v1.png"
+      ],
+      "notes": "视平线略高，留出右侧纵深感。"
+    }
+  ],
+  "art_board_files": [
+    "assets/art/artboard_LOC-001_v1.png"
+  ],
+  "notes": "亮度曲线：高光柔、对比度低；避免现代元素。"
+}

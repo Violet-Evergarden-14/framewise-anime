@@ -1,0 +1,169 @@
+# SAKUGA 关口检查清单（Human gates）
+# 每个关口：谁审、看什么、哪些是红线（必打回）、哪些可记录放行。
+# 与 docs/05_gates_and_qa.md 保持一致。
+
+schema_version: 1
+
+gates:
+  spec:
+    label: "G0 立项规格"
+    stage: "project.yaml"
+    reviewers: [制片人, 导演]
+    artifacts: [project.yaml]
+    checklist:
+      - 时长 / 帧率 / 分辨率 / 画幅 / 动画档位（limited|standard|full）明确
+      - 目标受众与风格基准（style_refs）明确
+      - 原作类型与原作素材清单（sources/index.json）一致
+      - 重试预算与返修上限已设置（budget）
+    red_lines: []
+    yellow_lines: []
+
+  source:
+    label: "G1 原作解读"
+    stage: "source_analysis"
+    reviewers: [导演, 编剧, 设定]
+    artifacts: [analysis/source_analysis.json]
+    checklist:
+      - 每个主要角色都有 evidence（source_id + locator + 原文引用）
+      - 名场面 / 不可改约束（canon_constraints）与原文可对应
+      - 改编风险与待确认问题已列出
+      - 没有凭空添加原作中不存在的关键设定
+    red_lines:
+      - 核心角色/设定与原作明显矛盾且无依据
+      - 关键结论没有引用来源（无法回查）
+    yellow_lines:
+      - 次要配角的描述较简略
+      - 存在 open_questions 尚未拍板
+
+  script:
+    label: "G2 剧本 / 系列构成"
+    stage: "screenplay"
+    reviewers: [导演, 编剧, 制片人]
+    artifacts: [bible/story_bible.json, bible/series_plan.json, episodes/ep01/screenplay.json]
+    checklist:
+      - 改编方针（faithful/balanced/loose）与 must_keep / forbidden 已明确
+      - 场景节拍能支撑目标时长，台词保留原作关键句
+      - 心理/旁白已转为可见动作、表情或少量モノローグ
+      - 角色台词风格与 story_bible 一致
+    red_lines:
+      - 违反 forbidden / do_not_change
+      - 关键角色 OOC 或原作主线被改写
+    yellow_lines:
+      - 节奏估计偏长/偏短 ±15% 以内
+      - 个别台词可在分镜阶段微调
+
+  storyboard:
+    label: "Gate A 分镜定稿（絵コンテ）"
+    stage: "storyboard"
+    reviewers: [导演, 演出]
+    artifacts: [episodes/ep01/storyboard.json]
+    checklist:
+      - cut 编号 C001… 连续且唯一；时长单位为帧（24fps）
+      - 全部 cut 时长之和 = 目标帧数（含片头/片尾余量策略）
+      - 每个 cut：景别 / 机位 / 运镜 / 动作 / 角色与表情 / 背景 / 道具 / 台词 / 音效 / 转场齐全
+      - 每个 cut 的 atmosphere、bgm_cues（cue_id/mood/帧区间）、sfx_cues（帧区间）已标注（或明确无）
+      - 轴线、视线匹配、道具连续性（continuity_notes）写明
+      - 兼用/复用 cut 已标 reuse_of；台词给出 timing_hint
+      - 标注コマ打ち倾向（performance_notes）
+    red_lines:
+      - cut 时长之和不等于目标帧数且未说明
+      - 剧情与原作必须保留场景冲突
+      - 同一角色在相邻 cut 中服装/造型无理由变化
+    yellow_lines:
+      - 个别 cut 的构图意图可留待 Layout 决定
+      - 镜头运动可微调
+
+  design:
+    label: "Gate B 设定定稿（キャラデザ・美術・色彩）"
+    stage: "design"
+    reviewers: [导演, 角色设计/总作监, 美术监督, 色彩设计]
+    artifacts: [assets/registry.json, assets/characters/*/sheet.json, assets/art/art_bible.json]
+    checklist:
+      - 每个角色：三面图（front/side/back）+ 表情集 + 色指定（hex 色号）
+      - 每个角色：must_match_features → consistency_anchors 一一对应；avoid 列表明确
+      - 美术设定：style_guide、location 调色板、color_script 与 story_bible 一致
+      - 资产已登记 registry（版本 / 文件 / prompt / refs）
+      - 色指定满足：每角色主色板 5–10 色、线色单独定义、阴影色可追加
+    red_lines:
+      - 角色造型与 must_match_features 冲突
+      - 缺少正/侧/背任一视角或色指定
+      - 角色之间无法区分（剪影/配色撞车）
+    yellow_lines:
+      - 小物/服装变体可后续补充
+      - 次要表情可后续追加
+
+  layout:
+    label: "Gate C Layout 审（レイアウト）"
+    stage: "layout"
+    reviewers: [作画監督, 演出]
+    artifacts: [episodes/ep01/cuts/C001/layout/layout.json, layout_v*.png, layout_qa.json]
+    checklist:
+      - 景别、机位、透视、视平线与分镜一致（对照 storyboard cut）
+      - 人物站位/大小/朝向符合 layout_notes 与设定比例
+      - 背景透视与人物地平线一致；预留相机运动余量
+      - 与角色设定并排/叠加对照：比例与造型无 off-model
+    red_lines:
+      - 构图与分镜镜头意图不符（景别/机位错）
+      - 人物比例或透视明显崩坏
+      - 关键角色 off-model
+    yellow_lines:
+      - 背景细节留给 C5
+      - 小范围位置微调
+    rework_protocol: "打回直接重跑 C1；下游 C2–C6 全部作废（状态机自动重置）"
+
+  genga:
+    label: "Gate D 原画审（原画・作監修正）"
+    stage: "genga"
+    reviewers: [作画監督, 总作画监督（关键镜）, 演出]
+    artifacts: [episodes/ep01/cuts/C001/genga/genga.json, timesheet.json, v*_G*.png]
+    checklist:
+      - 关键姿态覆盖动作/情绪节点；首帧为 G1
+      - 律表：层覆盖整段时长、无空隙；コマ打ち、关键帧帧号合理
+      - 角色一致：发型/服装/配饰/比例/色指定要素不漂移
+      - 手、脸、道具无明显崩坏；动作方向与轴线正确
+      - 表情与台词情绪匹配；台词 timing 与律表对位
+      - 可局部的用修正指示（corrections）而非整张重来
+    red_lines:
+      - 角色 off-model（脸/发型/服装/比例）
+      - 关键姿态不表达分镜要求的动作或情绪
+      - 律表时长与 cut 帧数不一致
+    yellow_lines:
+      - 次要过渡姿态可省略
+      - 衣褶/发丝细节可放过，记录后由 finish 统一
+    rework_protocol: "局部问题→corrections 指示重跑；方向性问题→target_stage=genga；可 target_stage=layout 回溯"
+
+  cut:
+    label: "Gate E Cut 成片审（撮影上がり）"
+    stage: "composite"
+    reviewers: [演出, 作画監督, 导演（抽检）]
+    artifacts: [episodes/ep01/cuts/C001/composite/composite.json, cut.mp4, composite_qa.json]
+    checklist:
+      - 播放观感：动作连贯、无跳帧/黑帧/闪烁；节奏与台词对位；台词 / SE / BGM 时机与画面节奏匹配，氛围与色彩一致
+      - 运镜（TU/TB/PAN）幅度与分镜一致；转场 fade in/out 正确
+      - 人物层与背景层光影/色调统一；遮挡关系正确
+      - 律表展开帧数与时长一致；台词字幕位置不挡主体
+      - 修复范围最小化：能改 finish 不改 douga，能改 douga 不改 genga
+    red_lines:
+      - 角色明显漂移或穿帮
+      - 帧数/时长错误、画面黑帧、严重闪烁
+      - 动作断链（关键姿态之间不连贯且无补间）
+    yellow_lines:
+      - 细微 jitter / 线宽波动（记录）
+      - 背景小瑕疵
+    rework_protocol: "打回时指定 target_stage ∈ {layout,genga,douga,finish,background,composite}，下游自动失效"
+
+  final:
+    label: "Gate F 全片审（完成）"
+    stage: "assembly"
+    reviewers: [导演, 制片人]
+    artifacts: [episodes/ep01/edit/edit_list.json, episode.mp4, episode_qc.json]
+    checklist:
+      - 全片连贯：跨 cut 服装/道具/光源方向/色彩一致
+      - 总时长与目标一致；黑场/闪白/静帧时长在容忍内
+      - cut 顺序、转场、字幕完整；片头片尾合规（如有）
+      - 交付清单齐全：母版视频、分镜、律表、设定、评审记录、账本
+    red_lines:
+      - cut 缺失/顺序错误/总时长超限
+      - 连续性问题明显（如服装突变）
+    yellow_lines:
+      - 个别 cut 可标注"下一版修"

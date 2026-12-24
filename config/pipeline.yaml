@@ -1,0 +1,63 @@
+# SAKUGA pipeline configuration (reference values; verify prices against official pages)
+
+schema_version: 1
+
+# Default provider: "mock" (offline placeholder) or "openai" (reference adapter)
+provider: mock
+
+providers:
+  mock:
+    description: 离线占位 provider：模板化 JSON + Pillow 占位图，用于打通流程、演示与测试，不代表真实生成质量。
+  openai:
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+    llm_model: gpt-6.3-astra
+    vision_model: gpt-6.3-astra
+    image_model: gpt-image-2.6
+    note: >
+      参考适配器（src/sakuga/providers/openai_astra.py），未在离线测试中调用；
+      参数、结构化输出格式与图像尺寸请按官方 API 文档核对后调整。
+
+# USD per 1M tokens — list price as of 2026-12 (以官方页面为准)
+pricing:
+  gpt-6.3-astra:
+    input_per_mtok: 8.0
+    cached_input_per_mtok: 0.4
+    output_per_mtok: 40.0
+    long_context_input_per_mtok: 16.0
+    long_context_output_per_mtok: 60.0
+    context_window_tokens: 1050000
+  gpt-image-2.6:
+    text_input_per_mtok: 5.0
+    image_input_per_mtok: 8.0
+    cached_image_input_per_mtok: 2.0
+    image_output_per_mtok: 30.0
+    approx_output_tokens_per_image:
+      low: 823
+      medium: 1449
+      high: 1756
+      xhigh: 3122
+      max: 7024
+
+# Default quality tier for image generation (low | medium | high | xhigh | max)
+image_quality: high
+# 每张资产/每个 cut 的候选数（1 = 无候选；pilot 建议 2-3，由人工/预检选择）
+candidates_per_asset: 1
+
+retry:
+  image_attempts_per_asset: 4
+  rework_rounds_per_gate: 2
+  douga_interp_retries: 2
+
+# Initial thresholds — calibrate them with the 1-minute pilot before relying on them.
+qa_thresholds:
+  identity_similarity_pass: 0.70      # ArcFace/InsightFace cosine
+  identity_similarity_repair_below: 0.65
+  layout_overlay_iou_min: 0.60
+  palette_delta_e_max: 8.0
+  flicker_luma_diff_max: 12.0
+  frame_count_tolerance: 1
+  cut_duration_tolerance_frames: 0
+
+# Human-free stages still write AutoQAReport; failures do not block the state
+# machine, they surface at the next human gate.

@@ -1,0 +1,21 @@
+schema_version: 0.1.0
+project_id: demo-short
+title: 风铃与旧车站
+kind: original
+logline: 盛夏午后，少女阿澈回到废弃的旧车站，接住一张十年前的车票。
+target_audience: ''
+language: zh-CN
+format:
+  fps: 24
+  width: 1280
+  height: 720
+  aspect: '16:9'
+  animation_tier: limited
+  target_runtime_sec: 12
+  episode_count: 1
+budget:
+  max_image_attempts_per_asset: 4
+  max_rework_rounds_per_gate: 2
+  max_douga_interp_retries: 2
+style_refs: []
+created_at: '2026-12-24T07:30:45Z'

@@ -1,0 +1,242 @@
+{
+  "$defs": {
+    "ImageIssue": {
+      "additionalProperties": false,
+      "description": "One self-check finding pinned to a position on one image.",
+      "properties": {
+        "issue_id": {
+          "default": "",
+          "title": "Issue Id",
+          "type": "string"
+        },
+        "stage": {
+          "default": "",
+          "title": "Stage",
+          "type": "string"
+        },
+        "drawing_ref": {
+          "default": "",
+          "title": "Drawing Ref",
+          "type": "string"
+        },
+        "file": {
+          "default": "",
+          "title": "File",
+          "type": "string"
+        },
+        "artifact_version": {
+          "default": 1,
+          "title": "Artifact Version",
+          "type": "integer"
+        },
+        "code": {
+          "default": "generic",
+          "title": "Code",
+          "type": "string"
+        },
+        "source": {
+          "default": "deterministic",
+          "enum": [
+            "deterministic",
+            "vlm",
+            "human"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "title": {
+          "default": "",
+          "title": "Title",
+          "type": "string"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        },
+        "severity": {
+          "default": "S2",
+          "enum": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/IssueRegion"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "fix_kind": {
+          "default": "none",
+          "enum": [
+            "none",
+            "fill",
+            "recolor",
+            "clip",
+            "retouch",
+            "rerender"
+          ],
+          "title": "Fix Kind",
+          "type": "string"
+        },
+        "fix_params": {
+          "additionalProperties": true,
+          "title": "Fix Params",
+          "type": "object"
+        },
+        "status": {
+          "default": "open",
+          "enum": [
+            "open",
+            "fixing",
+            "fixed",
+            "dismissed",
+            "superseded"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "fix_note": {
+          "default": "",
+          "title": "Fix Note",
+          "type": "string"
+        },
+        "fingerprint": {
+          "default": "",
+          "title": "Fingerprint",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "resolved_at": {
+          "default": "",
+          "title": "Resolved At",
+          "type": "string"
+        }
+      },
+      "title": "ImageIssue",
+      "type": "object"
+    },
+    "IssueHistoryEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "default": "",
+          "title": "At",
+          "type": "string"
+        },
+        "action": {
+          "default": "",
+          "title": "Action",
+          "type": "string"
+        },
+        "issue_id": {
+          "default": "",
+          "title": "Issue Id",
+          "type": "string"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "title": "IssueHistoryEntry",
+      "type": "object"
+    },
+    "IssueRegion": {
+      "additionalProperties": false,
+      "description": "Normalised bounding box (0..1 of the image) — where the problem is on the picture.",
+      "properties": {
+        "x": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "exclusiveMinimum": 0.0,
+          "maximum": 1.0,
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "exclusiveMinimum": 0.0,
+          "maximum": 1.0,
+          "title": "H",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ],
+      "title": "IssueRegion",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Per-cut issue ledger: every self-check finding pinned to a picture, with its fix history.",
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "cut_id": {
+      "title": "Cut Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "default": "ep01",
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "updated_at": {
+      "default": "",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "issues": {
+      "items": {
+        "$ref": "#/$defs/ImageIssue"
+      },
+      "title": "Issues",
+      "type": "array"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/IssueHistoryEntry"
+      },
+      "title": "History",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cut_id"
+  ],
+  "title": "IssueBook",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

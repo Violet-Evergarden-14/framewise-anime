@@ -1,0 +1,110 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "demo-short",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "assets": [
+    {
+      "asset_id": "CH-001",
+      "type": "character",
+      "name": "阿澈",
+      "status": "locked",
+      "current_version": 1,
+      "versions": [
+        {
+          "version": 1,
+          "files": [
+            {
+              "file": "assets/characters/CH-001/v1_front.png",
+              "kind": "turnaround",
+              "note": "front"
+            },
+            {
+              "file": "assets/characters/CH-001/v1_side.png",
+              "kind": "turnaround",
+              "note": "side"
+            },
+            {
+              "file": "assets/characters/CH-001/v1_back.png",
+              "kind": "turnaround",
+              "note": "back"
+            },
+            {
+              "file": "assets/characters/CH-001/v1_expr_0.png",
+              "kind": "expression",
+              "note": "平静"
+            },
+            {
+              "file": "assets/characters/CH-001/v1_expr_1.png",
+              "kind": "expression",
+              "note": "微笑"
+            },
+            {
+              "file": "assets/characters/CH-001/v1_expr_2.png",
+              "kind": "expression",
+              "note": "惊讶"
+            }
+          ],
+          "prompt": "16-year-old anime girl, dark blue chin-length bob hair, white hairpin on her left side, small mole under left eye, light blue sleeveless summer dress with white round collar and light blue waist ribbon, white canvas shoes, cel-shaded anime style, clean thin lineart, soft summer afternoon light",
+          "refs": [],
+          "created_by": "mock-deterministic",
+          "created_at": "2026-12-24T07:30:45Z",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "asset_id": "LOC-001",
+      "type": "location",
+      "name": "旧车站月台",
+      "status": "locked",
+      "current_version": 1,
+      "versions": [
+        {
+          "version": 1,
+          "files": [
+            {
+              "file": "assets/art/artboard_LOC-001_v1.png",
+              "kind": "art_board",
+              "note": ""
+            }
+          ],
+          "prompt": "木造屋檐的旧车站月台：屋檐、木柱、旧站牌、铁轨与远方原野。",
+          "refs": [],
+          "created_by": "mock-deterministic",
+          "created_at": "2026-12-24T07:30:45Z",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "asset_id": "STYLE-001",
+      "type": "style",
+      "name": "美术风格 / 设定",
+      "status": "locked",
+      "current_version": 1,
+      "versions": [
+        {
+          "version": 1,
+          "files": [
+            {
+              "file": "assets/art/artboard_LOC-001_v1.png",
+              "kind": "art_board",
+              "note": ""
+            }
+          ],
+          "prompt": "亮度曲线：高光柔、对比度低；避免现代元素。",
+          "refs": [],
+          "created_by": "mock-deterministic",
+          "created_at": "2026-12-24T07:30:45Z",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "target": "layout:C003",
+  "passed": true,
+  "checks": [
+    {
+      "name": "layout_follows_storyboard_camera_and_composition",
+      "passed": true,
+      "detail": "mock provider：离线占位检查（未真正看图）",
+      "severity": "error"
+    },
+    {
+      "name": "perspective_and_horizon_consistent",
+      "passed": true,
+      "detail": "mock provider：离线占位检查（未真正看图）",
+      "severity": "error"
+    },
+    {
+      "name": "character_scale_and_placement_reasonable",
+      "passed": true,
+      "detail": "mock provider：离线占位检查（未真正看图）",
+      "severity": "error"
+    }
+  ],
+  "issues": [],
+  "provenance": {
+    "generator": "mock-vision",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:31:47Z",
+    "attempt": 1,
+    "notes": ""
+  }
+}

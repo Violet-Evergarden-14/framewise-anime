@@ -1,0 +1,78 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "demo-short",
+  "episode_id": "ep01",
+  "title": "风铃与旧车站",
+  "logline": "盛夏午后，少女阿澈回到废弃的旧车站，接住一张十年前的车票。",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "slug": "EXT. 旧车站月台 - 盛夏午后",
+      "int_ext": "EXT",
+      "location_id": "LOC-001",
+      "time_of_day": "afternoon",
+      "summary": "阿澈回到旧车站，接住被风吹落的旧车票，明白有些东西一直都在。",
+      "source_refs": [
+        "SRC-001#1",
+        "SRC-001#2",
+        "SRC-001#3"
+      ],
+      "beats": [
+        {
+          "beat_id": "B01",
+          "type": "action",
+          "description": "盛夏午后，旧车站月台全景。阿澈站在站台一端，仰望屋檐下的风铃。蝉鸣。",
+          "character_id": "",
+          "line": "",
+          "emotion": "",
+          "est_duration_sec": 4.0
+        },
+        {
+          "beat_id": "B02",
+          "type": "action",
+          "description": "屋檐下的风铃特写被风吹动；阿澈的手从画右伸入。风铃“叮”的一声。",
+          "character_id": "",
+          "line": "",
+          "emotion": "",
+          "est_duration_sec": 3.0
+        },
+        {
+          "beat_id": "B03",
+          "type": "action",
+          "description": "阿澈接住飘落的旧车票，低头看清票面，怔了一下。",
+          "character_id": "",
+          "line": "",
+          "emotion": "",
+          "est_duration_sec": 2.0
+        },
+        {
+          "beat_id": "B04",
+          "type": "dialogue",
+          "description": "",
+          "character_id": "CH-001",
+          "line": "……还在啊。",
+          "emotion": "轻声、怀念",
+          "est_duration_sec": 1.0
+        },
+        {
+          "beat_id": "B05",
+          "type": "action",
+          "description": "阿澈把车票贴在胸口，回头望向镜头微笑；远处传来汽笛。",
+          "character_id": "",
+          "line": "",
+          "emotion": "",
+          "est_duration_sec": 2.0
+        }
+      ],
+      "est_duration_sec": 12.0
+    }
+  ],
+  "est_duration_sec": 12.0
+}

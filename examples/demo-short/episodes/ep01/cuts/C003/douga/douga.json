@@ -1,0 +1,632 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C003",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "code",
+    "provider": "local",
+    "created_at": "2026-12-24T07:31:48Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "timesheet_version": 1,
+  "drawings": [
+    {
+      "drawing_ref": "G1",
+      "file": "episodes/ep01/cuts/C003/genga/v1_G1.png",
+      "source": "genga",
+      "frames": [
+        0,
+        1
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-01",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-01.png",
+      "source": "inbetween_interp",
+      "frames": [
+        2,
+        3
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-02",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-02.png",
+      "source": "inbetween_interp",
+      "frames": [
+        4,
+        5
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-03",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-03.png",
+      "source": "inbetween_interp",
+      "frames": [
+        6,
+        7
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-04",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-04.png",
+      "source": "inbetween_interp",
+      "frames": [
+        8,
+        9
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-05",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-05.png",
+      "source": "inbetween_interp",
+      "frames": [
+        10,
+        11
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-06",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-06.png",
+      "source": "inbetween_interp",
+      "frames": [
+        12,
+        13
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-07",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-07.png",
+      "source": "inbetween_interp",
+      "frames": [
+        14,
+        15
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-08",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-08.png",
+      "source": "inbetween_interp",
+      "frames": [
+        16,
+        17
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-09",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-09.png",
+      "source": "inbetween_interp",
+      "frames": [
+        18,
+        19
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-10",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-10.png",
+      "source": "inbetween_interp",
+      "frames": [
+        20,
+        21
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-11",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-11.png",
+      "source": "inbetween_interp",
+      "frames": [
+        22,
+        23
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-12",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-12.png",
+      "source": "inbetween_interp",
+      "frames": [
+        24,
+        25
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-13",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-13.png",
+      "source": "inbetween_interp",
+      "frames": [
+        26,
+        27
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I000-029-14",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I000-029-14.png",
+      "source": "inbetween_interp",
+      "frames": [
+        28
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "G2",
+      "file": "episodes/ep01/cuts/C003/genga/v1_G2.png",
+      "source": "genga",
+      "frames": [
+        29,
+        30
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-01",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-01.png",
+      "source": "inbetween_interp",
+      "frames": [
+        31,
+        32
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-02",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-02.png",
+      "source": "inbetween_interp",
+      "frames": [
+        33,
+        34
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-03",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-03.png",
+      "source": "inbetween_interp",
+      "frames": [
+        35,
+        36
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-04",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-04.png",
+      "source": "inbetween_interp",
+      "frames": [
+        37,
+        38
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-05",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-05.png",
+      "source": "inbetween_interp",
+      "frames": [
+        39,
+        40
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-06",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-06.png",
+      "source": "inbetween_interp",
+      "frames": [
+        41,
+        42
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-07",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-07.png",
+      "source": "inbetween_interp",
+      "frames": [
+        43,
+        44
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-08",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-08.png",
+      "source": "inbetween_interp",
+      "frames": [
+        45,
+        46
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-09",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-09.png",
+      "source": "inbetween_interp",
+      "frames": [
+        47,
+        48
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-10",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-10.png",
+      "source": "inbetween_interp",
+      "frames": [
+        49,
+        50
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-11",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-11.png",
+      "source": "inbetween_interp",
+      "frames": [
+        51,
+        52
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I029-055-12",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I029-055-12.png",
+      "source": "inbetween_interp",
+      "frames": [
+        53,
+        54
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "G3",
+      "file": "episodes/ep01/cuts/C003/genga/v1_G3.png",
+      "source": "genga",
+      "frames": [
+        55,
+        56
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-01",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-01.png",
+      "source": "inbetween_interp",
+      "frames": [
+        57,
+        58
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-02",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-02.png",
+      "source": "inbetween_interp",
+      "frames": [
+        59,
+        60
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-03",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-03.png",
+      "source": "inbetween_interp",
+      "frames": [
+        61,
+        62
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-04",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-04.png",
+      "source": "inbetween_interp",
+      "frames": [
+        63,
+        64
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-05",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-05.png",
+      "source": "inbetween_interp",
+      "frames": [
+        65,
+        66
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-06",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-06.png",
+      "source": "inbetween_interp",
+      "frames": [
+        67,
+        68
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-07",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-07.png",
+      "source": "inbetween_interp",
+      "frames": [
+        69,
+        70
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-08",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-08.png",
+      "source": "inbetween_interp",
+      "frames": [
+        71,
+        72
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-09",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-09.png",
+      "source": "inbetween_interp",
+      "frames": [
+        73,
+        74
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-10",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-10.png",
+      "source": "inbetween_interp",
+      "frames": [
+        75,
+        76
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-11",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-11.png",
+      "source": "inbetween_interp",
+      "frames": [
+        77,
+        78
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-12",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-12.png",
+      "source": "inbetween_interp",
+      "frames": [
+        79,
+        80
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-13",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-13.png",
+      "source": "inbetween_interp",
+      "frames": [
+        81,
+        82
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I055-084-14",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I055-084-14.png",
+      "source": "inbetween_interp",
+      "frames": [
+        83
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "G4",
+      "file": "episodes/ep01/cuts/C003/genga/v1_G4.png",
+      "source": "genga",
+      "frames": [
+        84,
+        85
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-01",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-01.png",
+      "source": "inbetween_interp",
+      "frames": [
+        86,
+        87
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-02",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-02.png",
+      "source": "inbetween_interp",
+      "frames": [
+        88,
+        89
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-03",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-03.png",
+      "source": "inbetween_interp",
+      "frames": [
+        90,
+        91
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-04",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-04.png",
+      "source": "inbetween_interp",
+      "frames": [
+        92,
+        93
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-05",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-05.png",
+      "source": "inbetween_interp",
+      "frames": [
+        94,
+        95
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-06",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-06.png",
+      "source": "inbetween_interp",
+      "frames": [
+        96,
+        97
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-07",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-07.png",
+      "source": "inbetween_interp",
+      "frames": [
+        98,
+        99
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-08",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-08.png",
+      "source": "inbetween_interp",
+      "frames": [
+        100,
+        101
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-09",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-09.png",
+      "source": "inbetween_interp",
+      "frames": [
+        102,
+        103
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "I084-106-10",
+      "file": "episodes/ep01/cuts/C003/douga/v1_I084-106-10.png",
+      "source": "inbetween_interp",
+      "frames": [
+        104,
+        105
+      ],
+      "qa_passed": true,
+      "note": ""
+    },
+    {
+      "drawing_ref": "G5",
+      "file": "episodes/ep01/cuts/C003/genga/v1_G5.png",
+      "source": "genga",
+      "frames": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "qa_passed": true,
+      "note": ""
+    }
+  ],
+  "interp_failures": []
+}

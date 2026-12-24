@@ -1,0 +1,288 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "demo-short",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "sources_used": [
+    "SRC-001"
+  ],
+  "logline": "盛夏午后，少女阿澈回到废弃的旧车站，接住一张十年前的车票，与童年的记忆温柔重逢。",
+  "synopsis_short": "阿澈在废弃旧车站被风吹落的一张旧车票勾起童年回忆，她接住车票，轻声说“还在啊”。",
+  "synopsis_long": "盛夏午后的废弃旧车站，木屋檐下的褪色风铃仍在响。十六岁的阿澈穿着浅蓝色连衣裙回到这里——小时候她总在这里等妈妈下班的那班车。一阵风把夹在旧站牌缝里的车票吹落，阿澈伸手接住：票面是十年前的日期，终点站写着“远方”。她怔住，随后笑了，轻声说“……还在啊。”远处汽笛响起，一列看不见的火车驶过原野，阳光落在她的侧脸上。",
+  "chapter_index": [
+    {
+      "ref_id": "SRC-001#1",
+      "title": "旧车站与风铃",
+      "locator": "paragraphs 1-2",
+      "summary": "盛夏午后，废弃旧车站的屋檐下挂着褪色风铃；阿澈回到这里，回忆小时候等妈妈下班。",
+      "characters": [
+        "CH-001"
+      ],
+      "key_events": [
+        "阿澈回到旧车站",
+        "交代童年回忆"
+      ]
+    },
+    {
+      "ref_id": "SRC-001#2",
+      "title": "风与旧车票",
+      "locator": "paragraphs 3-5",
+      "summary": "风铃响起，旧车票飘落，阿澈接住并认出十年前的日期与“远方”终点站。",
+      "characters": [
+        "CH-001"
+      ],
+      "key_events": [
+        "风铃响",
+        "车票飘落",
+        "阿澈接住车票",
+        "阿澈说“还在啊”"
+      ]
+    },
+    {
+      "ref_id": "SRC-001#3",
+      "title": "汽笛与阳光",
+      "locator": "paragraph 6",
+      "summary": "远处汽笛响起，阿澈把车票贴在胸口，抬头望向风铃，阳光落在侧脸上。",
+      "characters": [
+        "CH-001"
+      ],
+      "key_events": [
+        "汽笛",
+        "阿澈贴车票于胸口",
+        "抬头望风铃"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "CH-001",
+      "name": "阿澈",
+      "aliases": [
+        "阿澈"
+      ],
+      "role": "protagonist",
+      "summary": "十六岁少女，回到童年常去的旧车站，与旧时光温柔重逢。",
+      "appearance": "深蓝色齐耳短发，左眼下一颗小泪痣；浅蓝色连衣裙、白色圆领、腰间浅蓝缎带，白色帆布鞋。",
+      "personality": "安静、念旧、细腻；情绪克制，用微笑代替眼泪。",
+      "speech_style": "轻声、简短、留白多；全片仅一句台词。",
+      "motivation": "回到童年等待妈妈下班的旧车站，确认那些记忆仍然“还在”。",
+      "arc": "从平静回望、怔住，到微笑释然，与时间达成和解。",
+      "relationships": [
+        "妈妈（只在回忆中提及，未出场）"
+      ],
+      "iconic_lines": [
+        "……还在啊。"
+      ],
+      "visual_cues": [
+        "深蓝短发",
+        "浅蓝连衣裙",
+        "白色发夹",
+        "旧车票",
+        "风铃"
+      ],
+      "evidence": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 2",
+          "quote": "她穿着浅蓝色的连衣裙，短发被风吹得微微扬起。"
+        },
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 5",
+          "quote": "“……还在啊。”她轻声说。"
+        }
+      ]
+    }
+  ],
+  "world": {
+    "setting": "现代中国南方小镇，盛夏，无人售票的废弃旧车站月台。",
+    "rules": [],
+    "locations": [
+      {
+        "location_id": "LOC-001",
+        "name": "旧车站月台",
+        "description": "木造屋檐、生锈铁轨、斑驳站牌；屋檐下挂着一只褪色风铃。",
+        "time_variants": [
+          "afternoon"
+        ],
+        "visual_cues": [
+          "木造屋檐",
+          "旧站牌",
+          "风铃",
+          "铁轨",
+          "夏日原野"
+        ],
+        "evidence": [
+          {
+            "source_id": "SRC-001",
+            "locator": "paragraph 1",
+            "quote": "木造的屋檐下还挂着一只褪色的风铃。"
+          }
+        ]
+      }
+    ],
+    "terminology": [
+      "风铃",
+      "旧站牌",
+      "旧车票",
+      "汽笛"
+    ]
+  },
+  "themes": [
+    "时间与记忆",
+    "告别与成长",
+    "日常中的温柔"
+  ],
+  "motifs": [
+    "风铃",
+    "旧车票",
+    "蝉鸣",
+    "汽笛",
+    "阳光"
+  ],
+  "timeline": [
+    {
+      "order": 1,
+      "event": "盛夏午后，阿澈回到废弃旧车站",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 1-2",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "event": "风铃响起，旧车票飘落，阿澈接住",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 3-4",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "event": "阿澈轻声说“还在啊”",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 5",
+          "quote": "……还在啊。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "event": "汽笛响起，阿澈把车票贴在胸口，抬头望风铃",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 6",
+          "quote": ""
+        }
+      ]
+    }
+  ],
+  "iconic_scenes": [
+    {
+      "scene_id": "SC-001",
+      "name": "接住旧车票",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 3-4",
+          "quote": "阿澈伸出手，稳稳地接住了它。"
+        }
+      ],
+      "why_it_matters": "全片的核心动作与情感转折点。",
+      "adaptation_priority": "must_keep"
+    },
+    {
+      "scene_id": "SC-002",
+      "name": "风铃响起",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 3",
+          "quote": "风铃“叮”地响了一声"
+        }
+      ],
+      "why_it_matters": "引出车票的道具线索，也是全片的听觉母题。",
+      "adaptation_priority": "must_keep"
+    },
+    {
+      "scene_id": "SC-003",
+      "name": "抬头望风铃的侧脸",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 6",
+          "quote": ""
+        }
+      ],
+      "why_it_matters": "收束画面，留白余韵。",
+      "adaptation_priority": "should_keep"
+    }
+  ],
+  "canon_constraints": [
+    {
+      "constraint_id": "CANON-01",
+      "statement": "阿澈是深蓝短发、浅蓝连衣裙的十六岁少女。",
+      "severity": "hard",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 2",
+          "quote": ""
+        }
+      ]
+    },
+    {
+      "constraint_id": "CANON-02",
+      "statement": "阿澈全片只有一句台词：“……还在啊。”",
+      "severity": "hard",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 5",
+          "quote": "……还在啊。"
+        }
+      ]
+    },
+    {
+      "constraint_id": "CANON-03",
+      "statement": "不出现完整的火车，只以画外汽笛暗示。",
+      "severity": "soft",
+      "source_refs": [
+        {
+          "source_id": "SRC-001",
+          "locator": "paragraph 6",
+          "quote": "一列看不见的火车驶过夏日的原野。"
+        }
+      ]
+    }
+  ],
+  "adaptation_risks": [
+    {
+      "risk": "原文大量内心回忆，若直白旁白化会破坏安静氛围。",
+      "severity": "medium",
+      "mitigation": "用风铃、车票等道具与动作承载情绪，不加旁白。"
+    },
+    {
+      "risk": "时长极短（12 秒 3 个 cut），节奏过满会失去留白。",
+      "severity": "medium",
+      "mitigation": "每 cut 只保留一个主动作，镜头运动放缓。"
+    }
+  ],
+  "open_questions": [
+    "“妈妈”是否需要以照片或剪影形式出现在背景中？（默认不出场）"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "$defs": {
+    "EditEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "cut_id": {
+          "title": "Cut Id",
+          "type": "string"
+        },
+        "order": {
+          "title": "Order",
+          "type": "integer"
+        },
+        "source_file": {
+          "default": "",
+          "title": "Source File",
+          "type": "string"
+        },
+        "duration_frames": {
+          "default": 0,
+          "title": "Duration Frames",
+          "type": "integer"
+        },
+        "transition": {
+          "default": "cut",
+          "enum": [
+            "cut",
+            "dissolve",
+            "wipe",
+            "fade_in",
+            "fade_out",
+            "match_cut",
+            "iris"
+          ],
+          "title": "Transition",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cut_id",
+        "order"
+      ],
+      "title": "EditEntry",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "fps": {
+      "default": 24,
+      "title": "Fps",
+      "type": "integer"
+    },
+    "cuts": {
+      "items": {
+        "$ref": "#/$defs/EditEntry"
+      },
+      "title": "Cuts",
+      "type": "array"
+    },
+    "total_duration_frames": {
+      "default": 0,
+      "title": "Total Duration Frames",
+      "type": "integer"
+    },
+    "output_video": {
+      "default": "",
+      "title": "Output Video",
+      "type": "string"
+    }
+  },
+  "required": [
+    "project_id",
+    "episode_id"
+  ],
+  "title": "EditList",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

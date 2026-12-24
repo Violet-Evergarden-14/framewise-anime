@@ -1,0 +1,449 @@
+{
+  "$defs": {
+    "BgmCue": {
+      "additionalProperties": false,
+      "description": "A frame-timed music cue. Reuse the same ``cue_id`` across cuts for continuous music.",
+      "properties": {
+        "cue_id": {
+          "default": "M01",
+          "title": "Cue Id",
+          "type": "string"
+        },
+        "name": {
+          "default": "",
+          "title": "Name",
+          "type": "string"
+        },
+        "mood": {
+          "default": "",
+          "title": "Mood",
+          "type": "string"
+        },
+        "start_frame": {
+          "minimum": 0,
+          "title": "Start Frame",
+          "type": "integer"
+        },
+        "end_frame": {
+          "exclusiveMinimum": 0,
+          "title": "End Frame",
+          "type": "integer"
+        },
+        "intensity": {
+          "default": "",
+          "title": "Intensity",
+          "type": "string"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start_frame",
+        "end_frame"
+      ],
+      "title": "BgmCue",
+      "type": "object"
+    },
+    "CutCharacter": {
+      "additionalProperties": false,
+      "properties": {
+        "character_id": {
+          "title": "Character Id",
+          "type": "string"
+        },
+        "expression": {
+          "default": "",
+          "title": "Expression",
+          "type": "string"
+        },
+        "action": {
+          "default": "",
+          "title": "Action",
+          "type": "string"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "character_id"
+      ],
+      "title": "CutCharacter",
+      "type": "object"
+    },
+    "CutDialogue": {
+      "additionalProperties": false,
+      "properties": {
+        "character_id": {
+          "default": "",
+          "title": "Character Id",
+          "type": "string"
+        },
+        "line": {
+          "default": "",
+          "title": "Line",
+          "type": "string"
+        },
+        "emotion": {
+          "default": "",
+          "title": "Emotion",
+          "type": "string"
+        },
+        "timing_hint": {
+          "default": "",
+          "title": "Timing Hint",
+          "type": "string"
+        },
+        "kind": {
+          "default": "dialogue",
+          "enum": [
+            "dialogue",
+            "monologue",
+            "narration",
+            "sfx"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "on_screen": {
+          "default": true,
+          "title": "On Screen",
+          "type": "boolean"
+        }
+      },
+      "title": "CutDialogue",
+      "type": "object"
+    },
+    "CutSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "cut_id": {
+          "title": "Cut Id",
+          "type": "string"
+        },
+        "order": {
+          "title": "Order",
+          "type": "integer"
+        },
+        "scene_id": {
+          "default": "",
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "duration_frames": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Frames",
+          "type": "integer"
+        },
+        "shot_size": {
+          "default": "MS",
+          "enum": [
+            "ECU",
+            "CU",
+            "MCU",
+            "MS",
+            "MLS",
+            "WS",
+            "EWS",
+            "INSERT",
+            "OTS",
+            "POV"
+          ],
+          "title": "Shot Size",
+          "type": "string"
+        },
+        "camera_angle": {
+          "default": "eye_level",
+          "enum": [
+            "eye_level",
+            "high",
+            "low",
+            "dutch",
+            "overhead",
+            "worm"
+          ],
+          "title": "Camera Angle",
+          "type": "string"
+        },
+        "camera_move": {
+          "default": "LOCKED",
+          "title": "Camera Move",
+          "type": "string"
+        },
+        "camera_notes": {
+          "default": "",
+          "title": "Camera Notes",
+          "type": "string"
+        },
+        "action": {
+          "default": "",
+          "title": "Action",
+          "type": "string"
+        },
+        "characters": {
+          "items": {
+            "$ref": "#/$defs/CutCharacter"
+          },
+          "title": "Characters",
+          "type": "array"
+        },
+        "background_location_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Background Location Id"
+        },
+        "time_of_day": {
+          "default": "",
+          "title": "Time Of Day",
+          "type": "string"
+        },
+        "props": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Props",
+          "type": "array"
+        },
+        "atmosphere": {
+          "default": "",
+          "title": "Atmosphere",
+          "type": "string"
+        },
+        "dialogue": {
+          "items": {
+            "$ref": "#/$defs/CutDialogue"
+          },
+          "title": "Dialogue",
+          "type": "array"
+        },
+        "sfx": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sfx",
+          "type": "array"
+        },
+        "sfx_cues": {
+          "items": {
+            "$ref": "#/$defs/SfxCue"
+          },
+          "title": "Sfx Cues",
+          "type": "array"
+        },
+        "bgm_cues": {
+          "items": {
+            "$ref": "#/$defs/BgmCue"
+          },
+          "title": "Bgm Cues",
+          "type": "array"
+        },
+        "transition_in": {
+          "default": "cut",
+          "enum": [
+            "cut",
+            "dissolve",
+            "wipe",
+            "fade_in",
+            "fade_out",
+            "match_cut",
+            "iris"
+          ],
+          "title": "Transition In",
+          "type": "string"
+        },
+        "transition_out": {
+          "default": "cut",
+          "enum": [
+            "cut",
+            "dissolve",
+            "wipe",
+            "fade_in",
+            "fade_out",
+            "match_cut",
+            "iris"
+          ],
+          "title": "Transition Out",
+          "type": "string"
+        },
+        "layout_notes": {
+          "default": "",
+          "title": "Layout Notes",
+          "type": "string"
+        },
+        "performance_notes": {
+          "default": "",
+          "title": "Performance Notes",
+          "type": "string"
+        },
+        "reuse_of": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reuse Of"
+        },
+        "panel_file": {
+          "default": "",
+          "title": "Panel File",
+          "type": "string"
+        },
+        "source_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Refs",
+          "type": "array"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cut_id",
+        "order",
+        "duration_frames"
+      ],
+      "title": "CutSpec",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "SfxCue": {
+      "additionalProperties": false,
+      "description": "A frame-timed sound effect / ambient cue within a cut (風鈴、蝉鳴、汽笛…).",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "start_frame": {
+          "minimum": 0,
+          "title": "Start Frame",
+          "type": "integer"
+        },
+        "end_frame": {
+          "exclusiveMinimum": 0,
+          "title": "End Frame",
+          "type": "integer"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "start_frame",
+        "end_frame"
+      ],
+      "title": "SfxCue",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "title": {
+      "default": "",
+      "title": "Title",
+      "type": "string"
+    },
+    "fps": {
+      "default": 24,
+      "title": "Fps",
+      "type": "integer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "total_duration_frames": {
+      "default": 0,
+      "title": "Total Duration Frames",
+      "type": "integer"
+    },
+    "cuts": {
+      "items": {
+        "$ref": "#/$defs/CutSpec"
+      },
+      "title": "Cuts",
+      "type": "array"
+    },
+    "continuity_notes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Continuity Notes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id",
+    "episode_id"
+  ],
+  "title": "Storyboard",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

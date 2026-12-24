@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+# local provider API settings saved from the web 「API 接入」 dialog (may contain an API key)
+config/providers.local.json
+config/providers.local.json.tmp
+# web frontend
+web/node_modules/
+# local render caches inside demo projects
+examples/**/episodes/**/composite/frames/
+examples/**/episodes/**/edit/frames/
+# user projects created from the web UI
+projects/

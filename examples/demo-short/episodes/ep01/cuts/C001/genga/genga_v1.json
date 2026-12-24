@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C001",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "layout_version": 1,
+  "drawings": [
+    {
+      "drawing_ref": "G1",
+      "drawing_no": 1,
+      "file": "episodes/ep01/cuts/C001/genga/v1_G1.png",
+      "pose": "阿澈站在站台左端，仰望屋檐，站姿放松",
+      "expression": "平静",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G2",
+      "drawing_no": 2,
+      "file": "episodes/ep01/cuts/C001/genga/v1_G2.png",
+      "pose": "风吹动短发与裙摆，人物微微侧头",
+      "expression": "平静",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G3",
+      "drawing_no": 3,
+      "file": "episodes/ep01/cuts/C001/genga/v1_G3.png",
+      "pose": "右手轻抬至胸前，目光仍望向风铃",
+      "expression": "期待",
+      "notes": ""
+    },
+    {
+      "drawing_ref": "G4",
+      "drawing_no": 4,
+      "file": "episodes/ep01/cuts/C001/genga/v1_G4.png",
+      "pose": "轻微微笑，保持仰望",
+      "expression": "微笑",
+      "notes": ""
+    }
+  ],
+  "timesheet_file": "episodes/ep01/cuts/C001/genga/timesheet_v1.json",
+  "prompt": "anime key animation drawing (genga), cut C001, clean black lineart on white, follow the approved layout, character on model, pose: 盛夏午后的旧车站月台，阿澈站在站台一端，仰望屋檐下的风铃。蝉鸣。",
+  "refs": [
+    "episodes/ep01/cuts/C001/layout/layout_v1.png",
+    "assets/characters/CH-001/v1_front.png",
+    "assets/characters/CH-001/v1_expr_0.png"
+  ],
+  "review_feedback": ""
+}

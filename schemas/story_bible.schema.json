@@ -1,0 +1,357 @@
+{
+  "$defs": {
+    "AdaptationPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "faithfulness": {
+          "default": "balanced",
+          "enum": [
+            "faithful",
+            "balanced",
+            "loose"
+          ],
+          "title": "Faithfulness",
+          "type": "string"
+        },
+        "tone": {
+          "default": "",
+          "title": "Tone",
+          "type": "string"
+        },
+        "target_audience": {
+          "default": "",
+          "title": "Target Audience",
+          "type": "string"
+        },
+        "must_keep": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Keep",
+          "type": "array"
+        },
+        "may_change": {
+          "items": {
+            "type": "string"
+          },
+          "title": "May Change",
+          "type": "array"
+        },
+        "forbidden": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Forbidden",
+          "type": "array"
+        },
+        "adaptation_notes": {
+          "default": "",
+          "title": "Adaptation Notes",
+          "type": "string"
+        }
+      },
+      "title": "AdaptationPolicy",
+      "type": "object"
+    },
+    "CharacterBibleEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "character_id": {
+          "title": "Character Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "default": "",
+          "title": "Role",
+          "type": "string"
+        },
+        "identity_notes": {
+          "default": "",
+          "title": "Identity Notes",
+          "type": "string"
+        },
+        "personality_notes": {
+          "default": "",
+          "title": "Personality Notes",
+          "type": "string"
+        },
+        "speech_style": {
+          "default": "",
+          "title": "Speech Style",
+          "type": "string"
+        },
+        "relationships": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Relationships",
+          "type": "array"
+        },
+        "arc": {
+          "default": "",
+          "title": "Arc",
+          "type": "string"
+        },
+        "must_match_features": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Match Features",
+          "type": "array"
+        },
+        "design_notes": {
+          "default": "",
+          "title": "Design Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "character_id",
+        "name"
+      ],
+      "title": "CharacterBibleEntry",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "locator": {
+          "default": "",
+          "title": "Locator",
+          "type": "string"
+        },
+        "quote": {
+          "default": "",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "LocationEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "time_variants": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Time Variants",
+          "type": "array"
+        },
+        "visual_cues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Visual Cues",
+          "type": "array"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "location_id",
+        "name"
+      ],
+      "title": "LocationEntry",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    },
+    "StyleGuide": {
+      "additionalProperties": false,
+      "properties": {
+        "art_style": {
+          "default": "",
+          "title": "Art Style",
+          "type": "string"
+        },
+        "line_weight": {
+          "default": "",
+          "title": "Line Weight",
+          "type": "string"
+        },
+        "shading": {
+          "default": "",
+          "title": "Shading",
+          "type": "string"
+        },
+        "color_mood": {
+          "default": "",
+          "title": "Color Mood",
+          "type": "string"
+        },
+        "camera_language": {
+          "default": "",
+          "title": "Camera Language",
+          "type": "string"
+        },
+        "reference_notes": {
+          "default": "",
+          "title": "Reference Notes",
+          "type": "string"
+        }
+      },
+      "title": "StyleGuide",
+      "type": "object"
+    },
+    "WorldBible": {
+      "additionalProperties": false,
+      "properties": {
+        "setting_summary": {
+          "default": "",
+          "title": "Setting Summary",
+          "type": "string"
+        },
+        "rules": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Rules",
+          "type": "array"
+        },
+        "locations": {
+          "items": {
+            "$ref": "#/$defs/LocationEntry"
+          },
+          "title": "Locations",
+          "type": "array"
+        },
+        "glossary": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Glossary",
+          "type": "array"
+        }
+      },
+      "title": "WorldBible",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "adaptation_policy": {
+      "$ref": "#/$defs/AdaptationPolicy"
+    },
+    "characters": {
+      "items": {
+        "$ref": "#/$defs/CharacterBibleEntry"
+      },
+      "title": "Characters",
+      "type": "array"
+    },
+    "world": {
+      "$ref": "#/$defs/WorldBible"
+    },
+    "themes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Themes",
+      "type": "array"
+    },
+    "motifs": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Motifs",
+      "type": "array"
+    },
+    "continuity_rules": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Continuity Rules",
+      "type": "array"
+    },
+    "style_guide": {
+      "$ref": "#/$defs/StyleGuide"
+    },
+    "do_not_change": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Do Not Change",
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id"
+  ],
+  "title": "StoryBible",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

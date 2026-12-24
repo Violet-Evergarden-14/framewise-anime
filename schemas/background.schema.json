@@ -1,0 +1,126 @@
+{
+  "$defs": {
+    "BgLayer": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "file": {
+          "default": "",
+          "title": "File",
+          "type": "string"
+        },
+        "parallax": {
+          "default": 0.0,
+          "title": "Parallax",
+          "type": "number"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "BgLayer",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "cut_id": {
+      "title": "Cut Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "location_id": {
+      "default": "",
+      "title": "Location Id",
+      "type": "string"
+    },
+    "time_of_day": {
+      "default": "",
+      "title": "Time Of Day",
+      "type": "string"
+    },
+    "layers": {
+      "items": {
+        "$ref": "#/$defs/BgLayer"
+      },
+      "title": "Layers",
+      "type": "array"
+    },
+    "reuse_of": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reuse Of"
+    },
+    "layout_version": {
+      "default": 0,
+      "title": "Layout Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "cut_id",
+    "episode_id"
+  ],
+  "title": "BackgroundArtifact",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

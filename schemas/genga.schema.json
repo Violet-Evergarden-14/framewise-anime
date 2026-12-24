@@ -1,0 +1,141 @@
+{
+  "$defs": {
+    "GengaDrawing": {
+      "additionalProperties": false,
+      "properties": {
+        "drawing_ref": {
+          "title": "Drawing Ref",
+          "type": "string"
+        },
+        "drawing_no": {
+          "default": 1,
+          "title": "Drawing No",
+          "type": "integer"
+        },
+        "file": {
+          "default": "",
+          "title": "File",
+          "type": "string"
+        },
+        "pose": {
+          "default": "",
+          "title": "Pose",
+          "type": "string"
+        },
+        "expression": {
+          "default": "",
+          "title": "Expression",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "drawing_ref"
+      ],
+      "title": "GengaDrawing",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "cut_id": {
+      "title": "Cut Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "layout_version": {
+      "default": 1,
+      "title": "Layout Version",
+      "type": "integer"
+    },
+    "drawings": {
+      "items": {
+        "$ref": "#/$defs/GengaDrawing"
+      },
+      "title": "Drawings",
+      "type": "array"
+    },
+    "timesheet_file": {
+      "default": "",
+      "title": "Timesheet File",
+      "type": "string"
+    },
+    "prompt": {
+      "default": "",
+      "title": "Prompt",
+      "type": "string"
+    },
+    "refs": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Refs",
+      "type": "array"
+    },
+    "review_feedback": {
+      "default": "",
+      "title": "Review Feedback",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cut_id",
+    "episode_id"
+  ],
+  "title": "GengaArtifact",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1.0",
+  "target": "cut:C003",
+  "passed": true,
+  "checks": [
+    {
+      "name": "frames_rendered",
+      "passed": true,
+      "detail": "120/120",
+      "severity": "error"
+    },
+    {
+      "name": "frame_files_written",
+      "passed": true,
+      "detail": "120/120",
+      "severity": "error"
+    },
+    {
+      "name": "cut_video_encoded",
+      "passed": true,
+      "detail": "",
+      "severity": "error"
+    },
+    {
+      "name": "cut_video_exists",
+      "passed": true,
+      "detail": "D:\\Projects\\sakuga\\examples\\demo-short\\episodes\\ep01\\cuts\\C003\\composite\\cut.mp4",
+      "severity": "error"
+    },
+    {
+      "name": "no_flicker_on_holds",
+      "passed": true,
+      "detail": "53 对停顿帧稳定",
+      "severity": "error"
+    },
+    {
+      "name": "no_unplanned_black_frames",
+      "passed": true,
+      "detail": "无",
+      "severity": "error"
+    }
+  ],
+  "issues": [],
+  "provenance": {
+    "generator": "code",
+    "provider": "mock",
+    "created_at": "",
+    "attempt": 1,
+    "notes": ""
+  }
+}

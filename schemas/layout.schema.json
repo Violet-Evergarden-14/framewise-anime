@@ -1,0 +1,140 @@
+{
+  "$defs": {
+    "LayoutSubject": {
+      "additionalProperties": false,
+      "properties": {
+        "character_id": {
+          "title": "Character Id",
+          "type": "string"
+        },
+        "position": {
+          "default": "",
+          "title": "Position",
+          "type": "string"
+        },
+        "scale": {
+          "default": "",
+          "title": "Scale",
+          "type": "string"
+        },
+        "facing": {
+          "default": "",
+          "title": "Facing",
+          "type": "string"
+        },
+        "pose_note": {
+          "default": "",
+          "title": "Pose Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "character_id"
+      ],
+      "title": "LayoutSubject",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "default": "mock",
+          "title": "Generator",
+          "type": "string"
+        },
+        "provider": {
+          "default": "mock",
+          "title": "Provider",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "",
+          "title": "Created At",
+          "type": "string"
+        },
+        "attempt": {
+          "default": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "cut_id": {
+      "title": "Cut Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "version": {
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "files": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Files",
+      "type": "array"
+    },
+    "prompt": {
+      "default": "",
+      "title": "Prompt",
+      "type": "string"
+    },
+    "refs": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Refs",
+      "type": "array"
+    },
+    "camera": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Camera",
+      "type": "object"
+    },
+    "subjects": {
+      "items": {
+        "$ref": "#/$defs/LayoutSubject"
+      },
+      "title": "Subjects",
+      "type": "array"
+    },
+    "background_notes": {
+      "default": "",
+      "title": "Background Notes",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cut_id",
+    "episode_id"
+  ],
+  "title": "LayoutArtifact",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "x-sakuga-schema-version": "0.1.0"
+}

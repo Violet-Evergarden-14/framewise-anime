@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1.0",
+  "asset_id": "CH-001",
+  "character_id": "CH-001",
+  "name": "阿澈",
+  "role": "protagonist",
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "version": 1,
+  "proportions": {
+    "height": "158cm",
+    "head_body_ratio": "6.5 头身",
+    "age": "16"
+  },
+  "features": [
+    "深蓝色齐耳短发，左侧别一枚白色发夹",
+    "左眼下方有一颗小泪痣",
+    "浅蓝色连衣裙，白色圆领，腰间浅蓝缎带",
+    "白色帆布鞋"
+  ],
+  "palette": [
+    {
+      "slot": "skin",
+      "name": "肤色",
+      "hex": "#F3D7C2",
+      "usage": "皮肤"
+    },
+    {
+      "slot": "hair",
+      "name": "发色",
+      "hex": "#2F4B7C",
+      "usage": "头发"
+    },
+    {
+      "slot": "eye",
+      "name": "瞳色",
+      "hex": "#35506E",
+      "usage": "眼睛"
+    },
+    {
+      "slot": "outfit_main",
+      "name": "连衣裙",
+      "hex": "#E9F1F8",
+      "usage": "连衣裙主体"
+    },
+    {
+      "slot": "outfit_secondary",
+      "name": "领口/缎带",
+      "hex": "#7FA9D4",
+      "usage": "白圆领边与腰间缎带"
+    },
+    {
+      "slot": "line",
+      "name": "线色",
+      "hex": "#1A1A1A",
+      "usage": "主线条"
+    }
+  ],
+  "line_color": "#1A1A1A",
+  "turnaround": [
+    {
+      "label": "front",
+      "file": "assets/characters/CH-001/v1_front.png",
+      "note": ""
+    },
+    {
+      "label": "side",
+      "file": "assets/characters/CH-001/v1_side.png",
+      "note": ""
+    },
+    {
+      "label": "back",
+      "file": "assets/characters/CH-001/v1_back.png",
+      "note": ""
+    }
+  ],
+  "expressions": [
+    {
+      "label": "平静",
+      "file": "assets/characters/CH-001/v1_expr_0.png",
+      "note": ""
+    },
+    {
+      "label": "微笑",
+      "file": "assets/characters/CH-001/v1_expr_1.png",
+      "note": ""
+    },
+    {
+      "label": "惊讶",
+      "file": "assets/characters/CH-001/v1_expr_2.png",
+      "note": ""
+    }
+  ],
+  "poses": [],
+  "consistency_anchors": [
+    "深蓝色齐耳短发（发梢内扣）",
+    "白色发夹固定在角色左耳上方",
+    "浅蓝色连衣裙 + 白色圆领 + 浅蓝腰间缎带",
+    "左眼下小泪痣"
+  ],
+  "avoid": [
+    "长发",
+    "双马尾",
+    "红色系服装",
+    "眼镜",
+    "改变发色"
+  ],
+  "prompt_positive": "16-year-old anime girl, dark blue chin-length bob hair, white hairpin on her left side, small mole under left eye, light blue sleeveless summer dress with white round collar and light blue waist ribbon, white canvas shoes, cel-shaded anime style, clean thin lineart, soft summer afternoon light",
+  "prompt_negative": "long hair, twin tails, red dress, glasses, extra accessories, text, watermark, deformed hands"
+}

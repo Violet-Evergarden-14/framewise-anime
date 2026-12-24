@@ -1,0 +1,272 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C001",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "mock-deterministic",
+    "provider": "mock",
+    "created_at": "2026-12-24T07:30:45Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "fps": 24,
+  "duration_frames": 96,
+  "layers": [
+    {
+      "layer_id": "A",
+      "name": "character",
+      "kind": "character",
+      "cells": [
+        {
+          "drawing_ref": "G1",
+          "start": 0,
+          "hold": 3,
+          "note": "key"
+        },
+        {
+          "drawing_ref": "I000-031-01",
+          "start": 3,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-02",
+          "start": 6,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-03",
+          "start": 9,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-04",
+          "start": 12,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-05",
+          "start": 15,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-06",
+          "start": 18,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-07",
+          "start": 21,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-08",
+          "start": 24,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-09",
+          "start": 27,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I000-031-10",
+          "start": 30,
+          "hold": 1,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "G2",
+          "start": 31,
+          "hold": 3,
+          "note": "key"
+        },
+        {
+          "drawing_ref": "I031-062-01",
+          "start": 34,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-02",
+          "start": 37,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-03",
+          "start": 40,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-04",
+          "start": 43,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-05",
+          "start": 46,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-06",
+          "start": 49,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-07",
+          "start": 52,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-08",
+          "start": 55,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-09",
+          "start": 58,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I031-062-10",
+          "start": 61,
+          "hold": 1,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "G3",
+          "start": 62,
+          "hold": 3,
+          "note": "key"
+        },
+        {
+          "drawing_ref": "I062-089-01",
+          "start": 65,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-02",
+          "start": 68,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-03",
+          "start": 71,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-04",
+          "start": 74,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-05",
+          "start": 77,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-06",
+          "start": 80,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-07",
+          "start": 83,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "I062-089-08",
+          "start": 86,
+          "hold": 3,
+          "note": "in-between"
+        },
+        {
+          "drawing_ref": "G4",
+          "start": 89,
+          "hold": 7,
+          "note": "key hold"
+        }
+      ]
+    },
+    {
+      "layer_id": "BG",
+      "name": "background",
+      "kind": "background",
+      "cells": [
+        {
+          "drawing_ref": "BG",
+          "start": 0,
+          "hold": 96,
+          "note": "background hold"
+        }
+      ]
+    }
+  ],
+  "dialogue": [],
+  "sfx_cues": [
+    {
+      "name": "蝉鸣",
+      "start_frame": 0,
+      "end_frame": 96,
+      "note": "持续、不抢戏，铺满整个镜头"
+    }
+  ],
+  "bgm_cues": [
+    {
+      "cue_id": "M-01",
+      "name": "旧站台的夏天",
+      "mood": "安静、怀旧、轻柔",
+      "start_frame": 0,
+      "end_frame": 96,
+      "intensity": "low",
+      "note": "全片同一 cue 连续；从 fade in 起"
+    }
+  ],
+  "camera_keys": [
+    {
+      "frame": 0,
+      "zoom": 1.0,
+      "x": 0.0,
+      "y": 0.0,
+      "note": "缓慢推近：zoom 1.00 → 1.10，匀速"
+    },
+    {
+      "frame": 95,
+      "zoom": 1.1,
+      "x": 0.0,
+      "y": 0.0,
+      "note": "缓慢推近：zoom 1.00 → 1.10，匀速"
+    }
+  ],
+  "notes": [
+    "cadence: 3-frame 作画节奏（一拍三）",
+    "key frames: [0, 31, 62, 89]",
+    "frame grid: 24 fps, 96 frames",
+    "演出备注: 站姿放松，呼吸感；一拍三。"
+  ],
+  "exposure_summary": "3-frame hold（一拍三）, 24 fps"
+}

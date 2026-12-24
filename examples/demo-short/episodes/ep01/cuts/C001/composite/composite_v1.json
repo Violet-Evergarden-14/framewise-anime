@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.1.0",
+  "cut_id": "C001",
+  "episode_id": "ep01",
+  "version": 1,
+  "provenance": {
+    "generator": "renderer",
+    "provider": "local",
+    "created_at": "2026-12-24T07:31:19Z",
+    "attempt": 1,
+    "notes": ""
+  },
+  "timesheet_version": 1,
+  "finish_version": 1,
+  "background_version": 1,
+  "render_plan": {
+    "fps": 24,
+    "width": 1280,
+    "height": 720,
+    "duration_frames": 96,
+    "character_layer_id": "A",
+    "camera_keys": [
+      {
+        "frame": 0,
+        "zoom": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "note": "缓慢推近：zoom 1.00 → 1.10，匀速"
+      },
+      {
+        "frame": 95,
+        "zoom": 1.1,
+        "x": 0.0,
+        "y": 0.0,
+        "note": "缓慢推近：zoom 1.00 → 1.10，匀速"
+      }
+    ],
+    "transition_in": "fade_in",
+    "transition_out": "cut",
+    "effects": [],
+    "subtitle_mode": "burn_in",
+    "output_video": "episodes/ep01/cuts/C001/composite/cut.mp4",
+    "frames_dir": "episodes/ep01/cuts/C001/composite/frames",
+    "passes": [
+      {
+        "order": 1,
+        "pass_id": "bg.far",
+        "title": "背景层 · 远景",
+        "kind": "background",
+        "detail": "按镜头相机变换（位移倍率 1+0.0）后叠入画面",
+        "params": {
+          "file": "episodes/ep01/cuts/C001/background/v1_far.png",
+          "parallax": 0.0
+        }
+      },
+      {
+        "order": 2,
+        "pass_id": "bg.mid",
+        "title": "背景层 · 中景",
+        "kind": "background",
+        "detail": "按镜头相机变换（位移倍率 1+0.25）后叠入画面",
+        "params": {
+          "file": "episodes/ep01/cuts/C001/background/v1_mid.png",
+          "parallax": 0.25
+        }
+      },
+      {
+        "order": 3,
+        "pass_id": "bg.fg",
+        "title": "背景层 · 近景",
+        "kind": "background",
+        "detail": "按镜头相机变换（位移倍率 1+0.6）后叠入画面",
+        "params": {
+          "file": "episodes/ep01/cuts/C001/background/v1_fg.png",
+          "parallax": 0.6
+        }
+      },
+      {
+        "order": 4,
+        "pass_id": "cel",
+        "title": "角色层（上色成稿）",
+        "kind": "cel",
+        "detail": "按律表取当前帧的动画编号 → 取上色成稿 → 同一相机变换 → 叠在背景之上",
+        "params": {
+          "character_layer_id": "A",
+          "drawings": 32,
+          "finish_version": 1,
+          "background_version": 1
+        }
+      },
+      {
+        "order": 5,
+        "pass_id": "camera",
+        "title": "镜头运动",
+        "kind": "fx",
+        "detail": "TU：相机关键帧 2 个，缩放 1.00–1.10",
+        "params": {
+          "camera_move": "TU",
+          "keys": [
+            {
+              "frame": 0,
+              "zoom": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "note": "缓慢推近：zoom 1.00 → 1.10，匀速"
+            },
+            {
+              "frame": 95,
+              "zoom": 1.1,
+              "x": 0.0,
+              "y": 0.0,
+              "note": "缓慢推近：zoom 1.00 → 1.10，匀速"
+            }
+          ],
+          "notes": [
+            "缓慢推近：zoom 1.00 → 1.10，匀速"
+          ]
+        }
+      },
+      {
+        "order": 6,
+        "pass_id": "transition",
+        "title": "转场（黑场渐变）",
+        "kind": "transition",
+        "detail": "入场 fade_in · 出场 cut（首尾各 min(12, 时长/4) 帧）",
+        "params": {
+          "in": "fade_in",
+          "out": "cut"
+        }
+      },
+      {
+        "order": 7,
+        "pass_id": "encode",
+        "title": "逐帧输出与编码",
+        "kind": "encode",
+        "detail": "96 帧 PNG → ffmpeg h264 cut.mp4",
+        "params": {
+          "fps": 24,
+          "frames": 96
+        }
+      }
+    ]
+  },
+  "output_video": "episodes/ep01/cuts/C001/composite/cut_v1.mp4",
+  "qc": {
+    "schema_version": "0.1.0",
+    "target": "cut:C001",
+    "passed": true,
+    "checks": [
+      {
+        "name": "frames_rendered",
+        "passed": true,
+        "detail": "96/96",
+        "severity": "error"
+      },
+      {
+        "name": "frame_files_written",
+        "passed": true,
+        "detail": "96/96",
+        "severity": "error"
+      },
+      {
+        "name": "cut_video_encoded",
+        "passed": true,
+        "detail": "",
+        "severity": "error"
+      },
+      {
+        "name": "cut_video_exists",
+        "passed": true,
+        "detail": "D:\\Projects\\sakuga\\examples\\demo-short\\episodes\\ep01\\cuts\\C001\\composite\\cut.mp4",
+        "severity": "error"
+      }
+    ],
+    "issues": [],
+    "provenance": {
+      "generator": "code",
+      "provider": "local",
+      "created_at": "2026-12-24T07:31:19Z",
+      "attempt": 1,
+      "notes": ""
+    }
+  }
+}
