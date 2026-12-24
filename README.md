@@ -5,6 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Tests](https://img.shields.io/badge/tests-108%20passed-2ea44f)](tests/)
 [![Web](https://img.shields.io/badge/Web-React%20%2B%20FastAPI-ff5b3d)](web/)
+[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#许可)
 [![UI](https://img.shields.io/badge/界面-纯中文-1f2328)](docs/10_build_and_selfcheck.md)
 
 > **逐格 FRAMEWISE** 是一个开源的 AI 动漫制作工作台：把「读原作 → 改编写剧本 → 画分镜 → 定设定 → 作画 → 编辑终审」整条动画生产流程串成一条可运行的工作顺序。AI 负责出稿和自检，确定性代码负责时间轴、分层与合成，你只在关口做审稿和决策。内置离线示例，不填任何 API Key 就能从原作一路跑到成片。
@@ -149,6 +150,10 @@ tests/                 108 个 pytest 用例
 ```
 
 覆盖：状态机与关口回路、律表、Schema 同步、端到端示例、Web API、AI 助手、联网搜索、Provider 设置、分层搭建 / 像素自检 / 一键修复 / 校准等。
+
+## 许可
+
+本项目采用**双许可**：你可以任选其一，按 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用本项目（`MIT OR Apache-2.0`）。参与贡献即表示你的贡献按同样方式双许可。
 
 ## 说明与边界
 
